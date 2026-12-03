@@ -28,6 +28,8 @@ def main() -> None:
     region_df = con.execute("SELECT * FROM gold_regional_summary").df()
     quadrant_df = con.execute("SELECT * FROM gold_quadrant_outliers").df()
     equity_df = con.execute("SELECT * FROM gold_subgroup_equity_gaps").df()
+    drivers_df = con.execute("SELECT * FROM gold_structural_drivers").df()
+    quartile_equity_df = con.execute("SELECT * FROM gold_quartile_equity_gaps").df()
     council_df = con.execute("SELECT * FROM gold_council_summary").df()
 
     council_df.to_csv(GOLD_CSV, index=False)
@@ -78,6 +80,31 @@ def main() -> None:
         })
     overlap_df = pd.DataFrame(overlap_rows).sort_values("mann_whitney_p", ascending=False)
 
+    # 3. Competing Structural Drivers Horse-Race (Asset Count vs. Stressors, Mutual Aid & Isolation)
+    driver_specs = [
+        ("Community Ownership: Asset Count (All 32 Councils)", "asset_count", drivers_df),
+        ("Community Ownership: Asset Count (Excl. Highlands & Islands, n=26)", "asset_count", drivers_df[drivers_df["macro_region"] != "Highlands & Islands"]),
+        ("Social Capital: Mutual Aid Agreement (Sheet 28)", "avg_mutual_aid_agreement", drivers_df),
+        ("Environmental Stressor: Neighbourhood Problems (Sheet 31)", "avg_neighbourhood_problems_pct", drivers_df),
+        ("Social Isolation: Never Lonely Share (Sheet 47)", "never_lonely_pct", drivers_df),
+        ("Social Contact: Weekly Socializing Share (Sheet 43)", "weekly_social_contact_pct", drivers_df),
+    ]
+
+    driver_rows = []
+    for label, col, sub_df in driver_specs:
+        clean_sub = sub_df.dropna(subset=[col, "belonging_very_strongly"])
+        r_p, p_p = stats.pearsonr(clean_sub[col], clean_sub["belonging_very_strongly"])
+        r_s, p_s = stats.spearmanr(clean_sub[col], clean_sub["belonging_very_strongly"])
+        driver_rows.append({
+            "explanatory_lever": label,
+            "pearson_r": round(float(r_p), 3),
+            "spearman_rho": round(float(r_s), 3),
+            "spearman_p": round(float(p_s), 4),
+            "effect_direction": "Positive" if r_s > 0 else "Negative",
+            "significant_05": "YES (p < 0.05)" if p_s < 0.05 else "NO (p >= 0.05)",
+        })
+    driver_comparison_df = pd.DataFrame(driver_rows)
+
     report = [
         "# Gold Layer Synthesis: Community Ownership, Regional Overlap & Subgroup Equity",
         "Cross-domain SQL and statistical synthesis across 32 Scottish Local Authorities.\n",
@@ -97,17 +124,23 @@ def main() -> None:
         df_to_markdown(quadrant_df),
         "\n## 5. Subgroup Equity & Suppression Audit in Top 5 Ownership Councils",
         df_to_markdown(equity_df),
-        "\n## 6. Full 32 Local Authority Master Table",
+        "\n## 6. Competing Structural Drivers: Asset Ownership vs. Local Environment & Isolation",
+        "Tests how strongly community asset counts predict `'Very strongly'` belonging compared to mutual aid, neighbourhood problems, loneliness, and social contact:\n",
+        df_to_markdown(driver_comparison_df),
+        "\n## 7. Socio-Economic Equity Gaps Across All Ownership Quartiles (Q1 -> Q4)",
+        "Tests whether higher community asset ownership narrows belonging disparities across Tenure, SIMD Deprivation, and Disability:\n",
+        df_to_markdown(quartile_equity_df),
+        "\n## 8. Full 32 Local Authority Master Table",
         df_to_markdown(council_df),
         "",
     ]
 
     OUTPUT_MD.write_text("\n".join(report), encoding="utf-8")
     print(f"Gold synthesis written to {OUTPUT_MD}")
-    print("\n--- HYPOTHESIS & CONFOUNDING TESTS ---")
-    print(corr_df.to_string(index=False))
-    print("\n--- CROSS-REGIONAL OVERLAP ---")
-    print(overlap_df.to_string(index=False))
+    print("\n--- COMPETING STRUCTURAL DRIVERS ---")
+    print(driver_comparison_df.to_string(index=False))
+    print("\n--- SOCIO-ECONOMIC EQUITY BY QUARTILE ---")
+    print(quartile_equity_df.to_string(index=False))
 
 
 if __name__ == "__main__":

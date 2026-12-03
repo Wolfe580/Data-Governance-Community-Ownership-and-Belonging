@@ -255,3 +255,126 @@ FROM top_councils t
 JOIN subgroup_extract s ON t.geography_code = s.geography_code
 ORDER BY t.asset_count DESC, s.subgroup;
 
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 6: COMPETING STRUCTURAL DRIVERS ACROSS 32 LOCAL AUTHORITIES
+-- Extracts Neighbourhood Problems (Sheet 31) and Weekly Social Contact (Sheet 43)
+-- to test alongside Asset Count, Mutual Aid, and Loneliness
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE VIEW shs_problems AS
+SELECT * FROM read_csv_auto('data/processed/silver_shs_05_neighbourhood_problems.csv');
+
+CREATE OR REPLACE VIEW shs_contact AS
+SELECT * FROM read_csv_auto('data/processed/silver_shs_07_social_contact.csv');
+
+CREATE OR REPLACE TABLE gold_structural_drivers AS
+WITH problems_all AS (
+    SELECT
+        geography_code,
+        ROUND(AVG(numeric_value), 3) AS avg_neighbourhood_problems_pct
+    FROM shs_problems
+    WHERE CAST(sheet_id AS VARCHAR) = '31'
+      AND LOWER(breakdown_category) = 'all'
+      AND LOWER(indicator_item) NOT LIKE 'base%'
+      AND is_suppressed = FALSE
+    GROUP BY geography_code
+),
+contact_all AS (
+    SELECT
+        geography_code,
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'at least once a week%' THEN numeric_value END) AS weekly_social_contact_pct
+    FROM shs_contact
+    WHERE CAST(sheet_id AS VARCHAR) = '43'
+      AND LOWER(indicator_item) = 'all'
+    GROUP BY geography_code
+)
+SELECT
+    g.geography_code,
+    g.geography_name,
+    g.macro_region,
+    g.asset_count,
+    g.asset_count_quartile,
+    g.belonging_very_strongly,
+    g.avg_mutual_aid_agreement,
+    g.never_lonely_pct,
+    p.avg_neighbourhood_problems_pct,
+    c.weekly_social_contact_pct
+FROM gold_council_summary g
+LEFT JOIN problems_all p ON g.geography_code = p.geography_code
+LEFT JOIN contact_all c ON g.geography_code = c.geography_code;
+
+
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 7: SOCIO-ECONOMIC EQUITY GAPS BY OWNERSHIP QUARTILE (Q1 -> Q4)
+-- Tests whether high asset ownership narrows Tenure, Deprivation & Disability gaps
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_quartile_equity_gaps AS
+WITH subgroup_slices AS (
+    -- Tenure (Sheet 25)
+    SELECT
+        geography_code,
+        'Tenure' AS dimension,
+        MAX(CASE WHEN LOWER(breakdown_category) = 'owner occupied' THEN numeric_value END) AS advantaged_val,
+        MAX(CASE WHEN LOWER(breakdown_category) = 'social rented' THEN numeric_value END) AS disadvantaged_val,
+        MAX(CASE WHEN LOWER(breakdown_category) = 'social rented' THEN is_suppressed END) AS is_suppressed
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '25' AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+
+    UNION ALL
+
+    SELECT
+        geography_code,
+        'Tenure (Private Rented)',
+        MAX(CASE WHEN LOWER(breakdown_category) = 'owner occupied' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'private rented' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'private rented' THEN is_suppressed END)
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '25' AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+
+    UNION ALL
+
+    -- SIMD Deprivation (Sheet 24)
+    SELECT
+        geography_code,
+        'SIMD Deprivation (Q5 Least vs Q1 Most Deprived)',
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'quintile 5%' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'quintile 1%' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'quintile 1%' THEN is_suppressed END)
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '24' AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+
+    UNION ALL
+
+    -- Disability (Sheet 26)
+    SELECT
+        geography_code,
+        'Disability (Non-Disabled vs Disabled)',
+        MAX(CASE WHEN LOWER(breakdown_category) = 'non disabled' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'disabled' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'disabled' THEN is_suppressed END)
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '26' AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+)
+SELECT
+    g.asset_count_quartile AS ownership_quartile,
+    CASE g.asset_count_quartile
+        WHEN 1 THEN 'Q1 (Lowest Assets)'
+        WHEN 2 THEN 'Q2 (Lower-Mid)'
+        WHEN 3 THEN 'Q3 (Upper-Mid)'
+        WHEN 4 THEN 'Q4 (Highest Assets)'
+    END AS tier_label,
+    s.dimension AS equity_comparison,
+    COUNT(*) AS total_councils,
+    SUM(CASE WHEN s.is_suppressed OR s.disadvantaged_val IS NULL OR s.advantaged_val IS NULL THEN 1 ELSE 0 END) AS suppressed_councils,
+    ROUND(AVG(s.advantaged_val) * 100, 1) AS avg_advantaged_belonging_pct,
+    ROUND(AVG(s.disadvantaged_val) * 100, 1) AS avg_disadvantaged_belonging_pct,
+    ROUND(AVG(s.disadvantaged_val - s.advantaged_val) * 100, 1) AS avg_equity_gap_pp
+FROM gold_council_summary g
+JOIN subgroup_slices s ON g.geography_code = s.geography_code
+GROUP BY g.asset_count_quartile, s.dimension
+ORDER BY s.dimension, g.asset_count_quartile;
+
+
