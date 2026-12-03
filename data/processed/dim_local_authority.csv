@@ -1,0 +1,34 @@
+geography_code,geography_name,geography_type,geography_name_clean
+S12000033,Aberdeen City,Council Areas,Aberdeen City
+S12000034,Aberdeenshire,Council Areas,Aberdeenshire
+S12000041,Angus,Council Areas,Angus
+S12000035,Argyll and Bute,Council Areas,Argyll and Bute
+S12000036,City of Edinburgh,Council Areas,City of Edinburgh
+S12000005,Clackmannanshire,Council Areas,Clackmannanshire
+S12000006,Dumfries and Galloway,Council Areas,Dumfries and Galloway
+S12000042,Dundee City,Council Areas,Dundee City
+S12000008,East Ayrshire,Council Areas,East Ayrshire
+S12000045,East Dunbartonshire,Council Areas,East Dunbartonshire
+S12000010,East Lothian,Council Areas,East Lothian
+S12000011,East Renfrewshire,Council Areas,East Renfrewshire
+S12000014,Falkirk,Council Areas,Falkirk
+S12000047,Fife,Council Areas,Fife
+S12000049,Glasgow City,Council Areas,Glasgow City
+S12000017,Highland,Council Areas,Highland
+S12000018,Inverclyde,Council Areas,Inverclyde
+S12000019,Midlothian,Council Areas,Midlothian
+S12000020,Moray,Council Areas,Moray
+S12000013,Na h-Eileanan Siar,Council Areas,Na h-Eileanan Siar
+S12000021,North Ayrshire,Council Areas,North Ayrshire
+S12000050,North Lanarkshire,Council Areas,North Lanarkshire
+S12000023,Orkney Islands,Council Areas,Orkney Islands
+S12000048,Perth and Kinross,Council Areas,Perth and Kinross
+S12000038,Renfrewshire,Council Areas,Renfrewshire
+S12000026,Scottish Borders,Council Areas,Scottish Borders
+S12000027,Shetland Islands,Council Areas,Shetland Islands
+S12000028,South Ayrshire,Council Areas,South Ayrshire
+S12000029,South Lanarkshire,Council Areas,South Lanarkshire
+S12000030,Stirling,Council Areas,Stirling
+S12000039,West Dunbartonshire,Council Areas,West Dunbartonshire
+S12000040,West Lothian,Council Areas,West Lothian
+S92000003,Scotland,Country,Scotland
