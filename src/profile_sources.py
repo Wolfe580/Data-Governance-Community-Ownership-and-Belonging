@@ -49,17 +49,19 @@ def main() -> None:
             report.extend(profile_dataframe(df))
             report.append("")
 
-        elif suffix in {".xlsx", ".xls"}:
-            excel = pd.ExcelFile(file_path)
+        elif suffix in {".xlsx", ".xls", ".ods"}:
+            engine = "odf" if suffix == ".ods" else None
+            excel = pd.ExcelFile(file_path, engine=engine)
             report.append(
                 f"- **Workbook Sheets ({len(excel.sheet_names)}):** "
                 f"{', '.join(f'`{s}`' for s in excel.sheet_names)}\n"
             )
             for sheet in excel.sheet_names:
                 report.append(f"### Sheet: `{sheet}`")
-                preview = pd.read_excel(file_path, sheet_name=sheet, nrows=10)
+                preview = pd.read_excel(file_path, sheet_name=sheet, engine=engine, nrows=10)
                 report.extend(profile_dataframe(preview))
                 report.append("")
+
 
     OUTPUT_FILE.write_text("\n".join(report), encoding="utf-8")
     print(f"Profile written to {OUTPUT_FILE}")
