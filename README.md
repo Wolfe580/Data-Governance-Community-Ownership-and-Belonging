@@ -53,19 +53,29 @@ All source materials are published by the Scottish Government under the Open Gov
 ```text
 ├── README.md                           # Project charter, governance scope & executive findings
 ├── data/
-│   └── rawdata/                            # Unmodified Scottish Government CSVs, Excel tables & PDFs
-│   ├── reports/                            # Scottish Government Reports
+│   ├── processed/                          # Location for processed raw data
+│   ├── rawdata/                            # Unmodified Scottish Government CSVs, Excel tables & PDFs
+│   └── reports/                            # Scottish Government Reports
 ├── docs/
 │   ├── 01_provenance_and_lineage.md    # Source criticism, multi-body aggregation & Mermaid lineage map
 │   ├── 02_business_glossary.md         # Standardized domain definitions, owners & stewardship rules
-│   └── 03_policy_blind_spots.md        # Cross-dataset findings & recommendations for future collection
+│   └── 03_assessment_of_findings       # Cross-dataset findings & recoomendations for future collections
+│   └── 04_summary_and_recommendations  # Condensed version of the project findings paired with recommendations on further steps
 ├── metadata/
 │   └── data_dictionary.csv             # Machine-readable schema, regex rules & sensitivity tiers
 ├── src/
 │   ├── quality_checks.sql              # Referential integrity, completeness & suppression assertions
-│   └── audit_profiler.py               # Automated schema, freshness & cross-dataset validation
+│   └── profile_sources.py              # Automated schema, freshness & cross-dataset validation
+│   └── extract_silver_tables.py        # TBD
+│   └── run_quality_audit.py            # TBD
+│   └── gold_analysis.sql               # TBD
+│   └── run_gold_analysis.py            # TBD
+│   └── generate_data_dictionary.py     # TBD
 └── outputs/
+    └── source_profile.md               # TBD
     └── governance_scorecard.md         # Summary of audit pass/fail metrics & remediation log
+    └── gold_analytical_findings        # TBD
+
 ```
 
 ---
