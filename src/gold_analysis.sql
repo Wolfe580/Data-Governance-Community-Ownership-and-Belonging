@@ -1,0 +1,255 @@
+-- ============================================================================
+-- GOLD LAYER ANALYTICAL SYNTHESIS (DuckDB SQL)
+-- Joins governed Silver tables across 32 Scottish Local Authorities to test:
+--   1. Positive, inverse, and null hypotheses (ownership vs. cohesion)
+--   2. Macro-regional stratification & cross-regional overlap
+--   3. Subgroup equity gaps (Disability, Tenure, SIMD Deprivation)
+-- ============================================================================
+
+CREATE OR REPLACE VIEW ownership_councils AS
+SELECT *
+FROM read_csv_auto('data/processed/silver_ownership_2025_council.csv')
+WHERE geography_type = 'Council Areas';
+
+CREATE OR REPLACE VIEW shs_belonging AS
+SELECT * FROM read_csv_auto('data/processed/silver_shs_03_community_belonging.csv');
+
+CREATE OR REPLACE VIEW shs_rating AS
+SELECT * FROM read_csv_auto('data/processed/silver_shs_01_neighbourhood_rating.csv');
+
+CREATE OR REPLACE VIEW shs_mutual_aid AS
+SELECT * FROM read_csv_auto('data/processed/silver_shs_04_mutual_aid.csv');
+
+CREATE OR REPLACE VIEW shs_loneliness AS
+SELECT * FROM read_csv_auto('data/processed/silver_shs_08_loneliness.csv');
+
+
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 1: MASTER COUNCIL OWNERSHIP & COHESION TABLE (32 LOCAL AUTHORITIES)
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_council_summary AS
+WITH belonging_all AS (
+    SELECT
+        geography_code,
+        MAX(CASE WHEN LOWER(indicator_item) = 'very strongly' THEN numeric_value END) AS belonging_very_strongly,
+        MAX(CASE WHEN LOWER(indicator_item) = 'fairly strongly' THEN numeric_value END) AS belonging_fairly_strongly,
+        ROUND(
+            COALESCE(MAX(CASE WHEN LOWER(indicator_item) = 'very strongly' THEN numeric_value END), 0) +
+            COALESCE(MAX(CASE WHEN LOWER(indicator_item) = 'fairly strongly' THEN numeric_value END), 0),
+            3
+        ) AS belonging_combined_strong
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '21'
+      AND LOWER(breakdown_category) = 'all'
+    GROUP BY geography_code
+),
+rating_all AS (
+    SELECT
+        geography_code,
+        MAX(CASE WHEN LOWER(indicator_item) = 'very/fairly good' THEN numeric_value END) AS neighbourhood_good_pct
+    FROM shs_rating
+    WHERE CAST(sheet_id AS VARCHAR) = '6'
+      AND LOWER(breakdown_category) = 'all'
+    GROUP BY geography_code
+),
+mutual_aid_all AS (
+    SELECT
+        geography_code,
+        ROUND(AVG(numeric_value), 3) AS avg_mutual_aid_agreement
+    FROM shs_mutual_aid
+    WHERE CAST(sheet_id AS VARCHAR) = '28'
+      AND LOWER(breakdown_category) = 'all'
+      AND is_suppressed = FALSE
+    GROUP BY geography_code
+),
+loneliness_all AS (
+    SELECT
+        geography_code,
+        MAX(CASE WHEN LOWER(indicator_item) LIKE 'none or almost none%' THEN numeric_value END) AS never_lonely_pct
+    FROM shs_loneliness
+    WHERE CAST(sheet_id AS VARCHAR) = '47'
+      AND LOWER(breakdown_category) = 'all'
+    GROUP BY geography_code
+)
+SELECT
+    o.geography_code,
+    o.geography_name,
+    CASE
+        WHEN o.geography_name IN ('Highland', 'Na h-Eileanan Siar', 'Orkney Islands', 'Shetland Islands', 'Argyll and Bute', 'Moray')
+            THEN 'Highlands & Islands'
+        WHEN o.geography_name IN ('Aberdeen City', 'Aberdeenshire', 'Angus', 'Dundee City', 'Perth and Kinross')
+            THEN 'North East & Tayside'
+        WHEN o.geography_name IN ('City of Edinburgh', 'East Lothian', 'Falkirk', 'Fife', 'Midlothian', 'Stirling', 'West Lothian', 'Clackmannanshire')
+            THEN 'East Central & Forth Valley'
+        WHEN o.geography_name IN ('East Ayrshire', 'East Dunbartonshire', 'East Renfrewshire', 'Glasgow City', 'Inverclyde', 'North Ayrshire', 'North Lanarkshire', 'Renfrewshire', 'South Ayrshire', 'South Lanarkshire', 'West Dunbartonshire')
+            THEN 'West Central (Former Strathclyde)'
+        ELSE 'South of Scotland (Borders & D&G)'
+    END AS macro_region,
+    o.asset_count,
+    o.group_count,
+    ROUND(o.area_hectares, 1) AS area_hectares,
+    ROUND(o.pct_land_area * 100, 3) AS pct_land_area,
+    NTILE(4) OVER (ORDER BY o.asset_count ASC) AS asset_count_quartile,
+    b.belonging_very_strongly,
+    b.belonging_combined_strong,
+    r.neighbourhood_good_pct,
+    m.avg_mutual_aid_agreement,
+    l.never_lonely_pct
+FROM ownership_councils o
+LEFT JOIN belonging_all b ON o.geography_code = b.geography_code
+LEFT JOIN rating_all r ON o.geography_code = r.geography_code
+LEFT JOIN mutual_aid_all m ON o.geography_code = m.geography_code
+LEFT JOIN loneliness_all l ON o.geography_code = l.geography_code
+ORDER BY o.asset_count DESC;
+
+
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 2: COHESION AVERAGES BY OWNERSHIP QUARTILE (Q1 LOW -> Q4 HIGH)
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_ownership_tier_comparison AS
+SELECT
+    asset_count_quartile AS ownership_quartile,
+    CASE asset_count_quartile
+        WHEN 1 THEN 'Q1 (Lowest Asset Count)'
+        WHEN 2 THEN 'Q2 (Lower-Mid)'
+        WHEN 3 THEN 'Q3 (Upper-Mid)'
+        WHEN 4 THEN 'Q4 (Highest Asset Count)'
+    END AS tier_label,
+    COUNT(*) AS councils_in_tier,
+    MIN(asset_count) || ' - ' || MAX(asset_count) AS asset_count_range,
+    ROUND(AVG(belonging_very_strongly) * 100, 1) AS avg_very_strong_belonging_pct,
+    ROUND(AVG(belonging_combined_strong) * 100, 1) AS avg_combined_belonging_pct,
+    ROUND(AVG(neighbourhood_good_pct) * 100, 1) AS avg_neighbourhood_good_pct,
+    ROUND(AVG(avg_mutual_aid_agreement) * 100, 1) AS avg_mutual_aid_pct,
+    ROUND(AVG(never_lonely_pct) * 100, 1) AS avg_never_lonely_pct
+FROM gold_council_summary
+GROUP BY asset_count_quartile
+ORDER BY asset_count_quartile;
+
+
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 3: MACRO-REGIONAL STRATIFICATION
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_regional_summary AS
+SELECT
+    macro_region,
+    COUNT(*) AS council_count,
+    SUM(asset_count) AS total_assets,
+    ROUND(AVG(asset_count), 1) AS avg_assets_per_council,
+    ROUND(AVG(belonging_very_strongly) * 100, 1) AS avg_very_strong_belonging_pct,
+    ROUND(AVG(belonging_combined_strong) * 100, 1) AS avg_combined_belonging_pct,
+    ROUND(AVG(avg_mutual_aid_agreement) * 100, 1) AS avg_mutual_aid_pct
+FROM gold_council_summary
+GROUP BY macro_region
+ORDER BY avg_very_strong_belonging_pct DESC;
+
+
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 4: QUADRANT & INVERSE CASE ANALYSIS (MEDIAN SPLIT)
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_quadrant_outliers AS
+WITH medians AS (
+    SELECT
+        MEDIAN(asset_count) AS med_assets,
+        MEDIAN(belonging_very_strongly) AS med_very_strong
+    FROM gold_council_summary
+)
+SELECT
+    g.geography_name,
+    g.macro_region,
+    g.asset_count,
+    ROUND(g.belonging_very_strongly * 100, 1) AS very_strong_belonging_pct,
+    ROUND(g.belonging_combined_strong * 100, 1) AS combined_belonging_pct,
+    CASE
+        WHEN g.asset_count >= m.med_assets AND g.belonging_very_strongly >= m.med_very_strong
+            THEN 'Aligned High (High Ownership + High Belonging)'
+        WHEN g.asset_count < m.med_assets AND g.belonging_very_strongly < m.med_very_strong
+            THEN 'Aligned Low (Low Ownership + Low Belonging)'
+        WHEN g.asset_count < m.med_assets AND g.belonging_very_strongly >= m.med_very_strong
+            THEN 'Inverse A: Low Ownership + High Belonging'
+        ELSE 'Inverse B: High Ownership + Low Belonging'
+    END AS hypothesis_quadrant
+FROM gold_council_summary g
+CROSS JOIN medians m
+ORDER BY hypothesis_quadrant, g.asset_count DESC;
+
+
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 5: SUBGROUP ESTRANGEMENT GAPS IN TOP 5 OWNERSHIP COUNCILS
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_subgroup_equity_gaps AS
+WITH top_councils AS (
+    SELECT geography_code, geography_name, asset_count
+    FROM ownership_councils
+    ORDER BY asset_count DESC
+    LIMIT 5
+),
+subgroup_extract AS (
+    SELECT
+        geography_code,
+        'SIMD Quintile 1 (20% Most Deprived)' AS subgroup,
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'quintile 1%' THEN numeric_value END) AS subgroup_val,
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'quintile 1%' THEN is_suppressed END) AS is_suppressed,
+        MAX(CASE WHEN LOWER(breakdown_category) = 'all' THEN numeric_value END) AS council_all_val
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '24'
+      AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+
+    UNION ALL
+
+    SELECT
+        geography_code,
+        'Tenure: Social Rented',
+        MAX(CASE WHEN LOWER(breakdown_category) = 'social rented' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'social rented' THEN is_suppressed END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'all' THEN numeric_value END)
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '25'
+      AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+
+    UNION ALL
+
+    SELECT
+        geography_code,
+        'Tenure: Private Rented',
+        MAX(CASE WHEN LOWER(breakdown_category) = 'private rented' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'private rented' THEN is_suppressed END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'all' THEN numeric_value END)
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '25'
+      AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+
+    UNION ALL
+
+    SELECT
+        geography_code,
+        'Disability: Disabled',
+        MAX(CASE WHEN LOWER(breakdown_category) = 'disabled' THEN numeric_value END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'disabled' THEN is_suppressed END),
+        MAX(CASE WHEN LOWER(breakdown_category) = 'all' THEN numeric_value END)
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '26'
+      AND LOWER(indicator_item) = 'very strongly'
+    GROUP BY geography_code
+)
+SELECT
+    t.geography_name,
+    t.asset_count,
+    s.subgroup,
+    ROUND(s.council_all_val * 100, 1) AS council_all_very_strong_pct,
+    CASE
+        WHEN s.is_suppressed THEN '[u] Suppressed'
+        WHEN s.subgroup_val IS NULL THEN 'N/A'
+        ELSE CAST(ROUND(s.subgroup_val * 100, 1) AS VARCHAR) || '%'
+    END AS subgroup_very_strong_pct,
+    CASE
+        WHEN s.is_suppressed OR s.subgroup_val IS NULL THEN 'Suppressed / Unknown'
+        ELSE CAST(ROUND((s.subgroup_val - s.council_all_val) * 100, 1) AS VARCHAR) || ' pp'
+    END AS gap_vs_council_avg
+FROM top_councils t
+JOIN subgroup_extract s ON t.geography_code = s.geography_code
+ORDER BY t.asset_count DESC, s.subgroup;
+
