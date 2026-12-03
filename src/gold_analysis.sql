@@ -127,10 +127,10 @@ safety_all AS (
 contact_all AS (
     SELECT
         geography_code,
-        MAX(CASE WHEN LOWER(indicator_item) = 'all' THEN numeric_value END) AS weekly_social_contact_pct
+        MAX(CASE WHEN LOWER(indicator_item) LIKE 'at least once a week%' THEN numeric_value END) AS weekly_social_contact_pct
     FROM shs_contact
     WHERE CAST(sheet_id AS VARCHAR) = '44'
-      AND LOWER(breakdown_category) LIKE 'at least once a week%'
+      AND LOWER(breakdown_category) = 'all'
     GROUP BY geography_code
 ),
 loneliness_all AS (

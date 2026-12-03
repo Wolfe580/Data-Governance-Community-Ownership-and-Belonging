@@ -23,17 +23,21 @@ def df_to_markdown(df: pd.DataFrame) -> str:
 
 def fit_standardized_ols(df: pd.DataFrame, target: str, features: list[tuple[str, str]]) -> tuple[pd.DataFrame, float, float]:
     """
-    Standardizes (z-scores) target and predictors to estimate relative beta weights,
-    t-statistics, p-values, and overall model R-squared across all 32 councils.
+    Standardizes (z-scores) target and non-constant predictors to estimate relative
+    beta weights, t-statistics, p-values, and overall model R-squared.
     """
-    cols = [target] + [col for _, col in features]
+    active_features = [
+        (lbl, col) for lbl, col in features
+        if col in df.columns and df[col].dropna().nunique() > 1
+    ]
+    cols = [target] + [col for _, col in active_features]
     clean = df[cols].dropna().copy()
     n = len(clean)
-    k = len(features)
+    k = len(active_features)
 
     z_df = (clean - clean.mean()) / clean.std(ddof=1)
     y = z_df[target].values
-    X_raw = z_df[[col for _, col in features]].values
+    X_raw = z_df[[col for _, col in active_features]].values
     X = np.column_stack([np.ones(n), X_raw])
 
     beta, _, _, _ = np.linalg.lstsq(X, y, rcond=None)
@@ -43,18 +47,18 @@ def fit_standardized_ols(df: pd.DataFrame, target: str, features: list[tuple[str
     ss_res = np.sum(residuals ** 2)
     ss_tot = np.sum((y - np.mean(y)) ** 2)
     r_squared = 1.0 - (ss_res / ss_tot)
-    adj_r_squared = 1.0 - (1.0 - r_squared) * (n - 1) / (n - k - 1)
+    adj_r_squared = 1.0 - (1.0 - r_squared) * (n - 1) / max(n - k - 1, 1)
 
-    mse = ss_res / (n - k - 1)
-    cov_beta = mse * np.linalg.inv(X.T @ X)
-    se_beta = np.sqrt(np.diag(cov_beta))
+    mse = ss_res / max(n - k - 1, 1)
+    cov_beta = mse * np.linalg.pinv(X.T @ X)
+    se_beta = np.sqrt(np.maximum(np.diag(cov_beta), 0.0))
 
     rows = []
-    for idx, (label, col) in enumerate(features, start=1):
+    for idx, (label, col) in enumerate(active_features, start=1):
         b_val = float(beta[idx])
         se_val = float(se_beta[idx])
-        t_val = b_val / se_val
-        p_val = float(2 * (1 - stats.t.cdf(abs(t_val), df=n - k - 1)))
+        t_val = b_val / se_val if se_val > 0 else 0.0
+        p_val = float(2 * (1 - stats.t.cdf(abs(t_val), df=max(n - k - 1, 1))))
         rows.append({
             "predictor_factor": label,
             "standardized_beta": round(b_val, 3),
@@ -66,7 +70,6 @@ def fit_standardized_ols(df: pd.DataFrame, target: str, features: list[tuple[str
 
     res_df = pd.DataFrame(rows).sort_values("standardized_beta", key=abs, ascending=False)
     return res_df, round(float(r_squared), 3), round(float(adj_r_squared), 3)
-
 
 def main() -> None:
     con = duckdb.connect(database=":memory:")
