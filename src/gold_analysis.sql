@@ -59,18 +59,20 @@ mutual_aid_all AS (
     FROM shs_mutual_aid
     WHERE CAST(sheet_id AS VARCHAR) = '28'
       AND LOWER(breakdown_category) = 'all'
+      AND LOWER(indicator_item) NOT LIKE 'base%'
       AND is_suppressed = FALSE
     GROUP BY geography_code
 ),
 loneliness_all AS (
     SELECT
         geography_code,
-        MAX(CASE WHEN LOWER(indicator_item) LIKE 'none or almost none%' THEN numeric_value END) AS never_lonely_pct
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'none or almost none%' THEN numeric_value END) AS never_lonely_pct
     FROM shs_loneliness
     WHERE CAST(sheet_id AS VARCHAR) = '47'
-      AND LOWER(breakdown_category) = 'all'
+      AND LOWER(indicator_item) = 'all'
     GROUP BY geography_code
 )
+
 SELECT
     o.geography_code,
     o.geography_name,

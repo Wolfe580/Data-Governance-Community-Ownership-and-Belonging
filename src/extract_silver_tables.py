@@ -31,6 +31,52 @@ def clean_label(val: object) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
+def normalize_geo_key(val: object) -> str:
+    """
+    Canonicalizes geography labels for deterministic Master Data matching:
+    - Lowercases, normalizes '&' -> 'and', strips punctuation
+    - Reorders inverted comma titles (e.g. 'Edinburgh, City of' -> 'city of edinburgh')
+    """
+    text = clean_label(val).lower()
+    if "," in text:
+        parts = [p.strip() for p in text.split(",", 1)]
+        text = f"{parts[1]} {parts[0]}"
+    text = text.replace("&", "and")
+    text = re.sub(r"[^a-z0-9\s]", "", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def resolve_geography_codes(
+    df: pd.DataFrame, source_col: str, dim_la: pd.DataFrame, context_label: str
+) -> pd.DataFrame:
+    """
+    Joins canonical GSS geography_code via normalized keys and logs any
+    unmatched non-footnote rows so reference-data drift never fails silently.
+    """
+    working = df.copy()
+    working["_geo_key"] = working[source_col].apply(normalize_geo_key)
+
+    lookup = dim_la[["geography_code", "geography_name", "geography_type"]].copy()
+    lookup["_geo_key"] = lookup["geography_name"].apply(normalize_geo_key)
+
+    merged = working.merge(
+        lookup[["_geo_key", "geography_code", "geography_name", "geography_type"]],
+        on="_geo_key",
+        how="left",
+    )
+
+    # Flag any unexpected unmatched geography labels (excluding blank/footnote rows)
+    unmatched = merged[
+        merged["geography_code"].isna()
+        & (merged["_geo_key"] != "")
+        & (~merged["_geo_key"].str.startswith(("note", "source", "total", "all", "z ", "v ")))
+    ][source_col].unique()
+
+    if len(unmatched) > 0:
+        print(f"[GOVERNANCE WARNING] Unmatched geographies in {context_label}: {list(unmatched)}")
+
+    matched = merged[merged["geography_code"].notna()].drop(columns=["_geo_key"])
+    return matched
 
 def build_dim_local_authority() -> pd.DataFrame:
     df = pd.read_csv(SHS_LEGACY_CSV, usecols=["GeographyCode", "GeographyName", "GeographyType"])
@@ -70,13 +116,7 @@ def extract_ownership_2025(dim_la: pd.DataFrame) -> None:
         }
     )
 
-    df["geography_name_clean"] = df["geography_name"].apply(clean_label)
-    # Keep only valid 32 councils + Scotland (drops trailing footnotes)
-    df = df.merge(
-        dim_la[["geography_code", "geography_type", "geography_name_clean"]],
-        on="geography_name_clean",
-        how="inner",
-    )
+    df = resolve_geography_codes(df, "geography_name", dim_la, "Ownership Table 12a")
 
     # Track negligible percentage flag [v] before numeric conversion
     df["is_negligible_pct"] = df["pct_land_area"].astype(str).str.contains(r"\[v\]", regex=True)
@@ -118,12 +158,7 @@ def parse_shs_sheet(excel: pd.ExcelFile, sheet_name: str, dim_la: pd.DataFrame) 
     id_cols = [headers[0], headers[1]]  # ['council', 'Rating' / 'Description' / 'Answer' / 'Sex']
     value_cols = [c for c in headers[2:] if c]
 
-    df["geography_name_clean"] = df[id_cols[0]].apply(clean_label)
-    df = df.merge(
-        dim_la[["geography_code", "geography_type", "geography_name_clean"]],
-        on="geography_name_clean",
-        how="inner",
-    )
+    df = resolve_geography_codes(df, id_cols[0], dim_la, f"SHS Sheet {sheet_name}")
 
     melted = df.melt(
         id_vars=["geography_code", "geography_name_clean", "geography_type", id_cols[1]],
