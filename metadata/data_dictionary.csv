@@ -1,0 +1,114 @@
+layer,table_name,table_rows,column_name,duckdb_type,observed_nulls,nullable,key_type,validation_rule,sensitivity_tier,business_definition
+Silver,dim_local_authority,33,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,dim_local_authority,33,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,dim_local_authority,33,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,dim_local_authority,33,geography_name_clean,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Whitespace- and footnote-stripped geography label retained for audit traceability.
+Gold,gold_council_ownership_cohesion,32,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Gold,gold_council_ownership_cohesion,32,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Gold,gold_council_ownership_cohesion,32,macro_region,VARCHAR,0,False,NONE,NOT NULL,Derived Analytical,Analytical grouping into 5 Scottish macro-regions for regional stratification and overlap testing.
+Gold,gold_council_ownership_cohesion,32,asset_count,BIGINT,0,False,NONE,asset_count >= group_count,Public (OGL v3.0),Cumulative count of land parcels and physical assets in community ownership (Dec 2025).
+Gold,gold_council_ownership_cohesion,32,group_count,BIGINT,0,False,NONE,group_count >= 0,Public (OGL v3.0),Count of distinct community-controlled organisations owning at least one asset.
+Gold,gold_council_ownership_cohesion,32,area_hectares,DOUBLE,0,False,NONE,area_hectares >= 0 OR NULL,Public (OGL v3.0),Terrestrial land footprint in hectares; NULL where assets lack land area (e.g. ferries/pontoons).
+Gold,gold_council_ownership_cohesion,32,pct_land_area,DOUBLE,5,True,NONE,0.0 <= val <= 1.0 (or 0-100 in Gold),Public (OGL v3.0),Share of total Local Authority land area in community ownership.
+Gold,gold_council_ownership_cohesion,32,asset_count_quartile,BIGINT,0,False,NONE,"IN (1, 2, 3, 4)",Derived Analytical,Equal-count quartile rank (NTILE(4)) ordering councils from lowest (1) to highest (4) asset count.
+Gold,gold_council_ownership_cohesion,32,belonging_very_strongly,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Public (OGL v3.0),Share of adults feeling they belong 'Very strongly' to their community (SHS 2025 Sheet 21 All).
+Gold,gold_council_ownership_cohesion,32,belonging_combined_strong,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Derived Analytical,Combined share of 'Very strongly' and 'Fairly strongly' belonging (SHS 2025 Sheet 21 All).
+Gold,gold_council_ownership_cohesion,32,neighbourhood_good_pct,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Public (OGL v3.0),Share of adults rating their neighbourhood 'Very/fairly good' (SHS 2025 Sheet 6 All).
+Gold,gold_council_ownership_cohesion,32,avg_mutual_aid_agreement,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Derived Analytical,Mean agreement across SHS 2025 Sheet 28 neighbourhood involvement statements.
+Gold,gold_council_ownership_cohesion,32,never_lonely_pct,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Public (OGL v3.0),Share of adults feeling lonely 'None or almost none of the time' (SHS 2025 Sheet 47 All).
+Silver,silver_ownership_2025_council,33,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_ownership_2025_council,33,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_ownership_2025_council,33,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_ownership_2025_council,33,asset_count,BIGINT,0,False,NONE,asset_count >= group_count,Public (OGL v3.0),Cumulative count of land parcels and physical assets in community ownership (Dec 2025).
+Silver,silver_ownership_2025_council,33,group_count,BIGINT,0,False,NONE,group_count >= 0,Public (OGL v3.0),Count of distinct community-controlled organisations owning at least one asset.
+Silver,silver_ownership_2025_council,33,area_hectares,DOUBLE,0,False,NONE,area_hectares >= 0 OR NULL,Public (OGL v3.0),Terrestrial land footprint in hectares; NULL where assets lack land area (e.g. ferries/pontoons).
+Silver,silver_ownership_2025_council,33,pct_land_area,DOUBLE,5,True,NONE,0.0 <= val <= 1.0 (or 0-100 in Gold),Public (OGL v3.0),Share of total Local Authority land area in community ownership.
+Silver,silver_ownership_2025_council,33,is_negligible_pct,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL v3.0),Governance flag indicating raw source contained [v] (percentage below display precision).
+Silver,silver_shs_01_neighbourhood_rating,17094,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_01_neighbourhood_rating,17094,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_01_neighbourhood_rating,17094,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_01_neighbourhood_rating,17094,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_01_neighbourhood_rating,17094,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_01_neighbourhood_rating,17094,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_01_neighbourhood_rating,17094,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_01_neighbourhood_rating,17094,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_01_neighbourhood_rating,17094,numeric_value,DOUBLE,5580,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_01_neighbourhood_rating,17094,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_01_neighbourhood_rating,17094,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
+Silver,silver_shs_02_neighbourhood_strengths,12705,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_02_neighbourhood_strengths,12705,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_02_neighbourhood_strengths,12705,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_02_neighbourhood_strengths,12705,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_02_neighbourhood_strengths,12705,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_02_neighbourhood_strengths,12705,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_02_neighbourhood_strengths,12705,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_02_neighbourhood_strengths,12705,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_02_neighbourhood_strengths,12705,numeric_value,DOUBLE,4386,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_02_neighbourhood_strengths,12705,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_02_neighbourhood_strengths,12705,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
+Silver,silver_shs_03_community_belonging,7920,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_03_community_belonging,7920,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_03_community_belonging,7920,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_03_community_belonging,7920,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_03_community_belonging,7920,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_03_community_belonging,7920,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_03_community_belonging,7920,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_03_community_belonging,7920,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_03_community_belonging,7920,numeric_value,DOUBLE,3045,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_03_community_belonging,7920,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_03_community_belonging,7920,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
+Silver,silver_shs_04_mutual_aid,4455,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_04_mutual_aid,4455,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_04_mutual_aid,4455,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_04_mutual_aid,4455,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_04_mutual_aid,4455,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_04_mutual_aid,4455,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_04_mutual_aid,4455,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_04_mutual_aid,4455,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_04_mutual_aid,4455,numeric_value,DOUBLE,1680,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_04_mutual_aid,4455,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_04_mutual_aid,4455,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
+Silver,silver_shs_05_neighbourhood_problems,13464,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_05_neighbourhood_problems,13464,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_05_neighbourhood_problems,13464,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_05_neighbourhood_problems,13464,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_05_neighbourhood_problems,13464,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_05_neighbourhood_problems,13464,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_05_neighbourhood_problems,13464,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_05_neighbourhood_problems,13464,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_05_neighbourhood_problems,13464,numeric_value,DOUBLE,3751,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_05_neighbourhood_problems,13464,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_05_neighbourhood_problems,13464,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
+Silver,silver_shs_06_perceived_safety,9796,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_06_perceived_safety,9796,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_06_perceived_safety,9796,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_06_perceived_safety,9796,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_06_perceived_safety,9796,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_06_perceived_safety,9796,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_06_perceived_safety,9796,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_06_perceived_safety,9796,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_06_perceived_safety,9796,numeric_value,DOUBLE,1831,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_06_perceived_safety,9796,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_06_perceived_safety,9796,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
+Silver,silver_shs_07_social_contact,6336,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_07_social_contact,6336,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_07_social_contact,6336,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_07_social_contact,6336,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_07_social_contact,6336,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_07_social_contact,6336,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_07_social_contact,6336,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_07_social_contact,6336,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_07_social_contact,6336,numeric_value,DOUBLE,849,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_07_social_contact,6336,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_07_social_contact,6336,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
+Silver,silver_shs_08_loneliness,6270,sheet_id,BIGINT,0,False,NONE,IN ('1'..'47'),Public (OGL v3.0),Source worksheet number from the SHS 2025 Neighbourhoods and Communities .ods release.
+Silver,silver_shs_08_loneliness,6270,table_title,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Full official title of the source SHS cross-tabulation worksheet.
+Silver,silver_shs_08_loneliness,6270,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
+Silver,silver_shs_08_loneliness,6270,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.
+Silver,silver_shs_08_loneliness,6270,geography_type,VARCHAR,0,False,NONE,"IN ('Council Areas', 'Country')",Public (OGL v3.0),Administrative geography tier distinguishing Local Authorities from national totals.
+Silver,silver_shs_08_loneliness,6270,indicator_dimension,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Row-axis dimension label from source worksheet (e.g. Rating, Description, Answer, Sex)."
+Silver,silver_shs_08_loneliness,6270,indicator_item,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Specific survey statement, response category, or demographic slice on the row axis."
+Silver,silver_shs_08_loneliness,6270,breakdown_category,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),"Column-axis demographic breakdown or response category (e.g. All, Disabled, Social rented, Base)."
+Silver,silver_shs_08_loneliness,6270,numeric_value,DOUBLE,1199,True,NONE,0.0 <= val <= 1.0 (excl. Base),Public (OGL - SDC Protected),Parsed survey proportion (0-1 scale) or unweighted respondent base; NULL when suppressed ([u]).
+Silver,silver_shs_08_loneliness,6270,is_suppressed,BOOLEAN,0,False,NONE,"IN (TRUE, FALSE)",Public (OGL - SDC Protected),Statistical Disclosure Control flag indicating cell was redacted ([u]) due to small sample base.
+Silver,silver_shs_08_loneliness,6270,raw_str,VARCHAR,0,False,NONE,NOT NULL,Public (OGL v3.0),Unmodified string value from Bronze worksheet preserved for lineage auditability.
