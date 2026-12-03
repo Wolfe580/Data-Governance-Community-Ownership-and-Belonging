@@ -4,8 +4,8 @@ Cross-domain SQL and statistical synthesis across 32 Scottish Local Authorities.
 ## 1. Cohesion Averages by Community Ownership Quartile
 | ownership_quartile | tier_label | councils_in_tier | asset_count_range | avg_very_strong_belonging_pct | avg_combined_belonging_pct | avg_neighbourhood_good_pct | avg_mutual_aid_pct | avg_never_lonely_pct |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Q1 (Lowest Asset Count) | 8 | 1 - 4 | 31.5 | 74.1 | 93.1 | 80.9 | 79.3 |
-| 2 | Q2 (Lower-Mid) | 8 | 4 - 13 | 35.6 | 81.7 | 94.5 | 84.7 | 79.2 |
+| 1 | Q1 (Lowest Asset Count) | 8 | 1 - 4 | 31.8 | 75.3 | 94.0 | 80.9 | 80.3 |
+| 2 | Q2 (Lower-Mid) | 8 | 4 - 13 | 35.3 | 80.5 | 93.6 | 84.7 | 78.2 |
 | 3 | Q3 (Upper-Mid) | 8 | 14 - 32 | 36.2 | 78.8 | 95.4 | 84.6 | 78.4 |
 | 4 | Q4 (Highest Asset Count) | 8 | 40 - 246 | 46.3 | 87.1 | 96.4 | 90.8 | 80.0 |
 
@@ -67,8 +67,8 @@ Pairs with `p >= 0.05` share statistically overlapping belonging distributions d
 | North Lanarkshire | West Central (Former Strathclyde) | 8 | 35.1 | 76.4 | Aligned Low (Low Ownership + Low Belonging) |
 | West Lothian | East Central & Forth Valley | 7 | 32.2 | 78.9 | Aligned Low (Low Ownership + Low Belonging) |
 | Midlothian | East Central & Forth Valley | 6 | 34.1 | 84.1 | Aligned Low (Low Ownership + Low Belonging) |
-| Renfrewshire | West Central (Former Strathclyde) | 4 | 33.1 | 79.9 | Aligned Low (Low Ownership + Low Belonging) |
 | West Dunbartonshire | West Central (Former Strathclyde) | 4 | 30.5 | 70.3 | Aligned Low (Low Ownership + Low Belonging) |
+| Renfrewshire | West Central (Former Strathclyde) | 4 | 33.1 | 79.9 | Aligned Low (Low Ownership + Low Belonging) |
 | Clackmannanshire | East Central & Forth Valley | 4 | 28.0 | 70.5 | Aligned Low (Low Ownership + Low Belonging) |
 | Aberdeen City | North East & Tayside | 4 | 26.6 | 78.3 | Aligned Low (Low Ownership + Low Belonging) |
 | Angus | North East & Tayside | 3 | 34.2 | 68.0 | Aligned Low (Low Ownership + Low Belonging) |
@@ -109,7 +109,40 @@ Pairs with `p >= 0.05` share statistically overlapping belonging distributions d
 | Orkney Islands | 62 | Tenure: Private Rented | 57.4 | [u] Suppressed | Suppressed / Unknown |
 | Orkney Islands | 62 | Tenure: Social Rented | 57.4 | [u] Suppressed | Suppressed / Unknown |
 
-## 6. Full 32 Local Authority Master Table
+## 6. Competing Structural Drivers: Asset Ownership vs. Local Environment & Isolation
+Tests how strongly community asset counts predict `'Very strongly'` belonging compared to mutual aid, neighbourhood problems, loneliness, and social contact:
+
+| explanatory_lever | pearson_r | spearman_rho | spearman_p | effect_direction | significant_05 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Community Ownership: Asset Count (All 32 Councils) | 0.41 | 0.558 | 0.0009 | Positive | YES (p < 0.05) |
+| Community Ownership: Asset Count (Excl. Highlands & Islands, n=26) | 0.286 | 0.285 | 0.158 | Positive | NO (p >= 0.05) |
+| Social Capital: Mutual Aid Agreement (Sheet 28) | 0.628 | 0.726 | 0.0 | Positive | YES (p < 0.05) |
+| Environmental Stressor: Neighbourhood Problems (Sheet 31) | -0.773 | -0.784 | 0.0 | Negative | YES (p < 0.05) |
+| Social Isolation: Never Lonely Share (Sheet 47) | 0.516 | 0.408 | 0.0203 | Positive | YES (p < 0.05) |
+
+## 7. Socio-Economic Equity Gaps Across All Ownership Quartiles (Q1 -> Q4)
+Tests whether higher community asset ownership narrows belonging disparities across Tenure, SIMD Deprivation, and Disability:
+
+| ownership_quartile | tier_label | equity_comparison | total_councils | suppressed_councils | avg_advantaged_belonging_pct | avg_disadvantaged_belonging_pct | avg_equity_gap_pp |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Q1 (Lowest Assets) | Disability (Non-Disabled vs Disabled) | 8 | 1.0 | 31.5 | 32.3 | 1.5 |
+| 2 | Q2 (Lower-Mid) | Disability (Non-Disabled vs Disabled) | 8 | 0.0 | 35.5 | 34.8 | -0.8 |
+| 3 | Q3 (Upper-Mid) | Disability (Non-Disabled vs Disabled) | 8 | 0.0 | 36.5 | 34.7 | -1.8 |
+| 4 | Q4 (Highest Assets) | Disability (Non-Disabled vs Disabled) | 8 | 0.0 | 45.3 | 48.4 | 3.0 |
+| 1 | Q1 (Lowest Assets) | SIMD Deprivation (Q5 Least vs Q1 Most Deprived) | 8 | 7.0 | 38.6 | 26.0 | -14.3 |
+| 2 | Q2 (Lower-Mid) | SIMD Deprivation (Q5 Least vs Q1 Most Deprived) | 8 | 8.0 | 43.7 | 30.7 | nan |
+| 3 | Q3 (Upper-Mid) | SIMD Deprivation (Q5 Least vs Q1 Most Deprived) | 8 | 4.0 | 38.5 | 28.2 | -8.4 |
+| 4 | Q4 (Highest Assets) | SIMD Deprivation (Q5 Least vs Q1 Most Deprived) | 8 | 8.0 | 46.8 | nan | nan |
+| 1 | Q1 (Lowest Assets) | Tenure | 8 | 2.0 | 36.0 | 23.3 | -11.8 |
+| 2 | Q2 (Lower-Mid) | Tenure | 8 | 3.0 | 38.7 | 27.8 | -11.8 |
+| 3 | Q3 (Upper-Mid) | Tenure | 8 | 1.0 | 39.0 | 32.8 | -5.2 |
+| 4 | Q4 (Highest Assets) | Tenure | 8 | 5.0 | 50.1 | 26.6 | -19.0 |
+| 1 | Q1 (Lowest Assets) | Tenure (Private Rented) | 8 | 8.0 | 36.0 | nan | nan |
+| 2 | Q2 (Lower-Mid) | Tenure (Private Rented) | 8 | 8.0 | 38.7 | nan | nan |
+| 3 | Q3 (Upper-Mid) | Tenure (Private Rented) | 8 | 5.0 | 39.0 | 20.2 | -10.8 |
+| 4 | Q4 (Highest Assets) | Tenure (Private Rented) | 8 | 8.0 | 50.1 | nan | nan |
+
+## 8. Full 32 Local Authority Master Table
 | geography_code | geography_name | macro_region | asset_count | group_count | area_hectares | pct_land_area | asset_count_quartile | belonging_very_strongly | belonging_combined_strong | neighbourhood_good_pct | avg_mutual_aid_agreement | never_lonely_pct |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | S12000017 | Highland | Highlands & Islands | 246 | 138 | 44902.6 | 1.75 | 4 | 0.43 | 0.863 | 0.945 | 0.874 | 0.763 |
@@ -125,8 +158,8 @@ Pairs with `p >= 0.05` share statistically overlapping belonging distributions d
 | S12000030 | Stirling | East Central & Forth Valley | 26 | 18 | 194.8 | 0.089 | 3 | 0.427 | 0.865 | 0.98 | 0.882 | 0.802 |
 | S12000049 | Glasgow City | West Central (Former Strathclyde) | 24 | 18 | 8.8 | 0.051 | 3 | 0.215 | 0.642 | 0.91 | 0.775 | 0.771 |
 | S12000021 | North Ayrshire | West Central (Former Strathclyde) | 18 | 11 | 70.0 | 0.079 | 3 | 0.275 | 0.782 | 0.924 | 0.782 | 0.697 |
-| S12000029 | South Lanarkshire | West Central (Former Strathclyde) | 15 | 10 | 95.9 | 0.054 | 3 | 0.405 | 0.806 | 0.947 | 0.839 | 0.833 |
 | S12000036 | City of Edinburgh | East Central & Forth Valley | 15 | 15 | 2.7 | 0.01 | 3 | 0.322 | 0.756 | 0.955 | 0.815 | 0.771 |
+| S12000029 | South Lanarkshire | West Central (Former Strathclyde) | 15 | 10 | 95.9 | 0.054 | 3 | 0.405 | 0.806 | 0.947 | 0.839 | 0.833 |
 | S12000010 | East Lothian | East Central & Forth Valley | 14 | 7 | 51.6 | 0.076 | 3 | 0.338 | 0.75 | 0.979 | 0.873 | 0.753 |
 | S12000008 | East Ayrshire | West Central (Former Strathclyde) | 13 | 9 | 31.4 | 0.025 | 2 | 0.291 | 0.821 | 0.936 | 0.807 | 0.711 |
 | S12000048 | Perth and Kinross | North East & Tayside | 13 | 10 | 469.6 | 0.089 | 2 | 0.37 | 0.896 | 0.948 | 0.879 | 0.832 |
@@ -135,12 +168,12 @@ Pairs with `p >= 0.05` share statistically overlapping belonging distributions d
 | S12000040 | West Lothian | East Central & Forth Valley | 7 | 5 | 20.1 | 0.047 | 2 | 0.322 | 0.789 | 0.898 | 0.816 | 0.725 |
 | S12000019 | Midlothian | East Central & Forth Valley | 6 | 5 | 0.4 | nan | 2 | 0.341 | 0.841 | 0.956 | 0.911 | 0.761 |
 | S12000018 | Inverclyde | West Central (Former Strathclyde) | 6 | 3 | 0.6 | nan | 2 | 0.478 | 0.794 | 0.966 | 0.83 | 0.827 |
-| S12000038 | Renfrewshire | West Central (Former Strathclyde) | 4 | 4 | 8.8 | 0.034 | 2 | 0.331 | 0.799 | 0.96 | 0.847 | 0.889 |
-| S12000039 | West Dunbartonshire | West Central (Former Strathclyde) | 4 | 4 | 4.6 | 0.029 | 1 | 0.305 | 0.703 | 0.892 | 0.846 | 0.808 |
+| S12000039 | West Dunbartonshire | West Central (Former Strathclyde) | 4 | 4 | 4.6 | 0.029 | 2 | 0.305 | 0.703 | 0.892 | 0.846 | 0.808 |
+| S12000038 | Renfrewshire | West Central (Former Strathclyde) | 4 | 4 | 8.8 | 0.034 | 1 | 0.331 | 0.799 | 0.96 | 0.847 | 0.889 |
 | S12000005 | Clackmannanshire | East Central & Forth Valley | 4 | 4 | 12.3 | 0.077 | 1 | 0.28 | 0.705 | 0.91 | 0.83 | 0.764 |
 | S12000033 | Aberdeen City | North East & Tayside | 4 | 4 | 8.4 | 0.045 | 1 | 0.266 | 0.783 | 0.92 | 0.804 | 0.791 |
 | S12000041 | Angus | North East & Tayside | 3 | 3 | 51.9 | 0.024 | 1 | 0.342 | 0.68 | 0.932 | 0.683 | 0.709 |
-| S12000014 | Falkirk | East Central & Forth Valley | 2 | 1 | 3.3 | 0.011 | 1 | 0.3 | 0.773 | 0.927 | 0.839 | 0.774 |
 | S12000045 | East Dunbartonshire | West Central (Former Strathclyde) | 2 | 2 | 16.1 | 0.092 | 1 | 0.368 | 0.805 | 0.988 | 0.867 | 0.865 |
+| S12000014 | Falkirk | East Central & Forth Valley | 2 | 1 | 3.3 | 0.011 | 1 | 0.3 | 0.773 | 0.927 | 0.839 | 0.774 |
 | S12000011 | East Renfrewshire | West Central (Former Strathclyde) | 1 | 1 | 0.1 | nan | 1 | 0.36 | 0.793 | 0.993 | 0.904 | 0.855 |
 | S12000042 | Dundee City | North East & Tayside | 1 | 1 | 0.2 | nan | 1 | 0.297 | 0.689 | 0.886 | 0.696 | 0.781 |

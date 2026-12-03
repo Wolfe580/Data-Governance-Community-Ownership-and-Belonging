@@ -93,6 +93,9 @@ def main() -> None:
     driver_rows = []
     for label, col, sub_df in driver_specs:
         clean_sub = sub_df.dropna(subset=[col, "belonging_very_strongly"])
+        if len(clean_sub) < 3:
+            continue
+        r_p, p_p = stats.pearsonr(clean_sub[col], clean_sub["belonging_very_strongly"])
         r_p, p_p = stats.pearsonr(clean_sub[col], clean_sub["belonging_very_strongly"])
         r_s, p_s = stats.spearmanr(clean_sub[col], clean_sub["belonging_very_strongly"])
         driver_rows.append({

@@ -283,7 +283,7 @@ contact_all AS (
         geography_code,
         MAX(CASE WHEN LOWER(breakdown_category) LIKE 'at least once a week%' THEN numeric_value END) AS weekly_social_contact_pct
     FROM shs_contact
-    WHERE CAST(sheet_id AS VARCHAR) = '43'
+    WHERE CAST(sheet_id AS VARCHAR) = '44'
       AND LOWER(indicator_item) = 'all'
     GROUP BY geography_code
 )
