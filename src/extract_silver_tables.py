@@ -31,6 +31,7 @@ def clean_label(val: object) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
+
 def normalize_geo_key(val: object) -> str:
     """
     Canonicalizes geography labels for deterministic Master Data matching:
@@ -63,20 +64,25 @@ def resolve_geography_codes(
         lookup[["_geo_key", "geography_code", "geography_name", "geography_type"]],
         on="_geo_key",
         how="left",
+        suffixes=("_raw", ""),
     )
 
     # Flag any unexpected unmatched geography labels (excluding blank/footnote rows)
+    raw_col = f"{source_col}_raw" if f"{source_col}_raw" in merged.columns else source_col
     unmatched = merged[
         merged["geography_code"].isna()
         & (merged["_geo_key"] != "")
         & (~merged["_geo_key"].str.startswith(("note", "source", "total", "all", "z ", "v ")))
-    ][source_col].unique()
+    ][raw_col].unique()
 
     if len(unmatched) > 0:
         print(f"[GOVERNANCE WARNING] Unmatched geographies in {context_label}: {list(unmatched)}")
 
-    matched = merged[merged["geography_code"].notna()].drop(columns=["_geo_key"])
+    matched = merged[merged["geography_code"].notna()].drop(columns=["_geo_key"], errors="ignore")
+    if f"{source_col}_raw" in matched.columns:
+        matched = matched.drop(columns=[f"{source_col}_raw"])
     return matched
+
 
 def build_dim_local_authority() -> pd.DataFrame:
     df = pd.read_csv(SHS_LEGACY_CSV, usecols=["GeographyCode", "GeographyName", "GeographyType"])
@@ -128,7 +134,7 @@ def extract_ownership_2025(dim_la: pd.DataFrame) -> None:
 
     out_cols = [
         "geography_code",
-        "geography_name_clean",
+        "geography_name",
         "geography_type",
         "asset_count",
         "group_count",
@@ -136,7 +142,7 @@ def extract_ownership_2025(dim_la: pd.DataFrame) -> None:
         "pct_land_area",
         "is_negligible_pct",
     ]
-    df = df[out_cols].rename(columns={"geography_name_clean": "geography_name"})
+    df = df[out_cols]
     df.to_csv(SILVER_DIR / "silver_ownership_2025_council.csv", index=False)
     print(f"Saved silver_ownership_2025_council.csv ({len(df)} rows)")
 
@@ -161,7 +167,7 @@ def parse_shs_sheet(excel: pd.ExcelFile, sheet_name: str, dim_la: pd.DataFrame) 
     df = resolve_geography_codes(df, id_cols[0], dim_la, f"SHS Sheet {sheet_name}")
 
     melted = df.melt(
-        id_vars=["geography_code", "geography_name_clean", "geography_type", id_cols[1]],
+        id_vars=["geography_code", "geography_name", "geography_type", id_cols[1]],
         value_vars=value_cols,
         var_name="breakdown_category",
         value_name="raw_value",
@@ -182,7 +188,7 @@ def parse_shs_sheet(excel: pd.ExcelFile, sheet_name: str, dim_la: pd.DataFrame) 
         "sheet_id",
         "table_title",
         "geography_code",
-        "geography_name_clean",
+        "geography_name",
         "geography_type",
         "indicator_dimension",
         "indicator_item",
@@ -191,11 +197,11 @@ def parse_shs_sheet(excel: pd.ExcelFile, sheet_name: str, dim_la: pd.DataFrame) 
         "is_suppressed",
         "raw_str",
     ]
-    return melted[out_cols].rename(columns={"geography_name_clean": "geography_name"})
+    return melted[out_cols]
 
 
 def extract_shs_2025_domains(dim_la: pd.DataFrame) -> None:
-    print("Loading SHS 2025 .ods workbook (this can takes ~30-60s)...")
+    print("Loading SHS 2025 .ods workbook (this takes ~30-60s)...")
     excel = pd.ExcelFile(SHS_2025_ODS, engine="odf")
 
     for domain_name, sheet_nums in SHS_DOMAINS:
