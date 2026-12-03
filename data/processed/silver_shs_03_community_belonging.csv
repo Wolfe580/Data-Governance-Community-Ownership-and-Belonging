@@ -71,6 +71,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Male,0.02,False,0.02
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Male,0.005,False,0.005
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Base,Male,90.0,False,90
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Male,0.324,False,0.324
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Male,0.43,False,0.43
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Male,0.197,False,0.197
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Male,0.049,False,0.049
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Male,0.0,False,0.0
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Base,Male,330.0,False,330
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Very strongly,Male,0.226,False,0.226
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Male,0.526,False,0.526
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Male,0.172,False,0.172
@@ -263,6 +269,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Female,0.028,False,0.028
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Female,0.0,False,0.0
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Base,Female,130.0,False,130
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Female,0.322,False,0.322
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Female,0.433,False,0.433
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Female,0.2,False,0.2
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Female,0.042,False,0.042
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Female,0.003,False,0.003
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Base,Female,400.0,False,400
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Very strongly,Female,0.371,False,0.371
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Female,0.422,False,0.422
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Female,0.17,False,0.17
@@ -455,6 +467,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Prefer not to say,,True,[u]
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Prefer not to say,,True,[u]
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Base,Prefer not to say,0.0,False,0
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Prefer not to say,,True,[u]
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Prefer not to say,,True,[u]
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Prefer not to say,,True,[u]
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Prefer not to say,,True,[u]
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Prefer not to say,,True,[u]
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Base,Prefer not to say,0.0,False,0
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Very strongly,Prefer not to say,,True,[u]
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Prefer not to say,,True,[u]
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Prefer not to say,,True,[u]
@@ -647,6 +665,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,All,0.025,False,0.025
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,All,0.002,False,0.002
 21,Strength of feeling of belonging to community by sex,S12000011,East Renfrewshire,Council Areas,Answer,Base,All,230.0,False,230
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,All,0.322,False,0.322
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,All,0.434,False,0.434
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,All,0.198,False,0.198
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,All,0.045,False,0.045
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,All,0.002,False,0.002
+21,Strength of feeling of belonging to community by sex,S12000036,City of Edinburgh,Council Areas,Answer,Base,All,740.0,False,740
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Very strongly,All,0.3,False,0.3
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,All,0.473,False,0.473
 21,Strength of feeling of belonging to community by sex,S12000014,Falkirk,Council Areas,Answer,Not very strongly,All,0.171,False,0.171
@@ -839,6 +863,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,16 to 24,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,16 to 24,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Base,16 to 24,20.0,False,20
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,16 to 24,0.346,False,0.346
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,16 to 24,0.489,False,0.489
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,16 to 24,0.117,False,0.117
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,16 to 24,0.048,False,0.048
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,16 to 24,0.0,False,0.0
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Base,16 to 24,50.0,False,50
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Very strongly,16 to 24,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,16 to 24,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Not very strongly,16 to 24,,True,[u]
@@ -1031,6 +1061,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,25 to 34,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,25 to 34,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Base,25 to 34,20.0,False,20
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,25 to 34,0.226,False,0.226
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,25 to 34,0.472,False,0.472
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,25 to 34,0.239,False,0.239
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,25 to 34,0.06,False,0.06
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,25 to 34,0.004,False,0.004
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Base,25 to 34,160.0,False,160
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Very strongly,25 to 34,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,25 to 34,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Not very strongly,25 to 34,,True,[u]
@@ -1223,6 +1259,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,35 to 44,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,35 to 44,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Base,35 to 44,40.0,False,40
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,35 to 44,0.268,False,0.268
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,35 to 44,0.458,False,0.458
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,35 to 44,0.238,False,0.238
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,35 to 44,0.032,False,0.032
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,35 to 44,0.004,False,0.004
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Base,35 to 44,140.0,False,140
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Very strongly,35 to 44,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,35 to 44,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Not very strongly,35 to 44,,True,[u]
@@ -1415,6 +1457,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,45 to 59,0.008,False,0.008
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,45 to 59,0.0,False,0.0
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Base,45 to 59,50.0,False,50
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,45 to 59,0.348,False,0.348
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,45 to 59,0.431,False,0.431
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,45 to 59,0.188,False,0.188
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,45 to 59,0.033,False,0.033
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,45 to 59,0.0,False,0.0
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Base,45 to 59,160.0,False,160
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Very strongly,45 to 59,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,45 to 59,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Not very strongly,45 to 59,,True,[u]
@@ -1607,6 +1655,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,60 to 74,0.0,False,0.0
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,60 to 74,0.011,False,0.011
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Base,60 to 74,50.0,False,50
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,60 to 74,0.406,False,0.406
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,60 to 74,0.352,False,0.352
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,60 to 74,0.172,False,0.172
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,60 to 74,0.069,False,0.069
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,60 to 74,0.0,False,0.0
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Base,60 to 74,130.0,False,130
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Very strongly,60 to 74,0.356,False,0.356
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,60 to 74,0.429,False,0.429
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Not very strongly,60 to 74,0.148,False,0.148
@@ -1799,6 +1853,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,75 and over,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,75 and over,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Base,75 and over,40.0,False,40
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,75 and over,0.473,False,0.473
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,75 and over,0.348,False,0.348
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,75 and over,0.17,False,0.17
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,75 and over,0.009,False,0.009
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,75 and over,0.0,False,0.0
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Base,75 and over,90.0,False,90
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Very strongly,75 and over,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,75 and over,,True,[u]
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Not very strongly,75 and over,,True,[u]
@@ -1991,6 +2051,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,All,0.025,False,0.025
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,All,0.002,False,0.002
 22,Strength of feeling of belonging to community by age,S12000011,East Renfrewshire,Council Areas,Answer,Base,All,230.0,False,230
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,All,0.322,False,0.322
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,All,0.434,False,0.434
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,All,0.198,False,0.198
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,All,0.045,False,0.045
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,All,0.002,False,0.002
+22,Strength of feeling of belonging to community by age,S12000036,City of Edinburgh,Council Areas,Answer,Base,All,740.0,False,740
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Very strongly,All,0.3,False,0.3
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,All,0.473,False,0.473
 22,Strength of feeling of belonging to community by age,S12000014,Falkirk,Council Areas,Answer,Not very strongly,All,0.171,False,0.171
@@ -2183,6 +2249,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,White: Scottish,0.019,False,0.019
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,White: Scottish,0.003,False,0.003
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Base,White: Scottish,180.0,False,180
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,White: Scottish,0.381,False,0.381
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,White: Scottish,0.428,False,0.428
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,White: Scottish,0.151,False,0.151
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,White: Scottish,0.04,False,0.04
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,White: Scottish,0.0,False,0.0
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Base,White: Scottish,390.0,False,390
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Very strongly,White: Scottish,0.347,False,0.347
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,White: Scottish,0.474,False,0.474
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Not very strongly,White: Scottish,0.116,False,0.116
@@ -2375,6 +2447,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,White: Other British,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,White: Other British,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Base,White: Other British,10.0,False,10
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,White: Other British,0.269,False,0.269
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,White: Other British,0.489,False,0.489
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,White: Other British,0.208,False,0.208
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,White: Other British,0.033,False,0.033
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,White: Other British,0.0,False,0.0
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Base,White: Other British,110.0,False,110
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Very strongly,White: Other British,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,White: Other British,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Not very strongly,White: Other British,,True,[u]
@@ -2567,6 +2645,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,White: Other,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,White: Other,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Base,White: Other,10.0,False,10
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,White: Other,0.247,False,0.247
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,White: Other,0.392,False,0.392
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,White: Other,0.295,False,0.295
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,White: Other,0.057,False,0.057
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,White: Other,0.009,False,0.009
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Base,White: Other,120.0,False,120
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Very strongly,White: Other,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,White: Other,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Not very strongly,White: Other,,True,[u]
@@ -2759,6 +2843,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Minority Ethnic Groups,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Minority Ethnic Groups,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Base,Minority Ethnic Groups,20.0,False,20
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Minority Ethnic Groups,0.276,False,0.276
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Minority Ethnic Groups,0.448,False,0.448
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Minority Ethnic Groups,0.221,False,0.221
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Minority Ethnic Groups,0.055,False,0.055
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Minority Ethnic Groups,0.0,False,0.0
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Base,Minority Ethnic Groups,120.0,False,120
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Very strongly,Minority Ethnic Groups,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Minority Ethnic Groups,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Minority Ethnic Groups,,True,[u]
@@ -2951,6 +3041,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Refused,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Refused,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Base,Refused,0.0,False,0
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Refused,,True,[u]
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Refused,,True,[u]
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Refused,,True,[u]
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Refused,,True,[u]
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Refused,,True,[u]
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Base,Refused,0.0,False,0
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Very strongly,Refused,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Refused,,True,[u]
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Refused,,True,[u]
@@ -3143,6 +3239,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,All,0.025,False,0.025
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,All,0.002,False,0.002
 23,Strength of feeling of belonging to community by ethnicity,S12000011,East Renfrewshire,Council Areas,Answer,Base,All,230.0,False,230
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,All,0.322,False,0.322
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,All,0.434,False,0.434
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,All,0.198,False,0.198
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,All,0.045,False,0.045
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,All,0.002,False,0.002
+23,Strength of feeling of belonging to community by ethnicity,S12000036,City of Edinburgh,Council Areas,Answer,Base,All,740.0,False,740
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Very strongly,All,0.3,False,0.3
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,All,0.473,False,0.473
 23,Strength of feeling of belonging to community by ethnicity,S12000014,Falkirk,Council Areas,Answer,Not very strongly,All,0.171,False,0.171
@@ -3335,6 +3437,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Quintile 1 - 20% most deprived,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Quintile 1 - 20% most deprived,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Base,Quintile 1 - 20% most deprived,10.0,False,10
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Quintile 1 - 20% most deprived,0.332,False,0.332
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Quintile 1 - 20% most deprived,0.389,False,0.389
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Quintile 1 - 20% most deprived,0.194,False,0.194
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Quintile 1 - 20% most deprived,0.085,False,0.085
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Quintile 1 - 20% most deprived,0.0,False,0.0
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Base,Quintile 1 - 20% most deprived,90.0,False,90
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Very strongly,Quintile 1 - 20% most deprived,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Quintile 1 - 20% most deprived,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Quintile 1 - 20% most deprived,,True,[u]
@@ -3527,6 +3635,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Quintile 2,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Quintile 2,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Base,Quintile 2,20.0,False,20
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Quintile 2,0.301,False,0.301
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Quintile 2,0.471,False,0.471
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Quintile 2,0.145,False,0.145
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Quintile 2,0.077,False,0.077
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Quintile 2,0.006,False,0.006
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Base,Quintile 2,120.0,False,120
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Very strongly,Quintile 2,0.286,False,0.286
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Quintile 2,0.438,False,0.438
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Quintile 2,0.167,False,0.167
@@ -3719,6 +3833,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Quintile 3,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Quintile 3,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Base,Quintile 3,20.0,False,20
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Quintile 3,0.237,False,0.237
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Quintile 3,0.467,False,0.467
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Quintile 3,0.239,False,0.239
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Quintile 3,0.056,False,0.056
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Quintile 3,0.0,False,0.0
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Base,Quintile 3,80.0,False,80
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Very strongly,Quintile 3,0.325,False,0.325
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Quintile 3,0.517,False,0.517
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Quintile 3,0.097,False,0.097
@@ -3911,6 +4031,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Quintile 4,0.008,False,0.008
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Quintile 4,0.0,False,0.0
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Base,Quintile 4,60.0,False,60
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Quintile 4,0.237,False,0.237
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Quintile 4,0.474,False,0.474
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Quintile 4,0.228,False,0.228
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Quintile 4,0.058,False,0.058
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Quintile 4,0.003,False,0.003
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Base,Quintile 4,150.0,False,150
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Very strongly,Quintile 4,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Quintile 4,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Quintile 4,,True,[u]
@@ -4103,6 +4229,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Quintile 5 - 20% least deprived,0.008,False,0.008
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Quintile 5 - 20% least deprived,0.0,False,0.0
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Base,Quintile 5 - 20% least deprived,110.0,False,110
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Quintile 5 - 20% least deprived,0.394,False,0.394
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Quintile 5 - 20% least deprived,0.402,False,0.402
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Quintile 5 - 20% least deprived,0.192,False,0.192
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Quintile 5 - 20% least deprived,0.012,False,0.012
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Quintile 5 - 20% least deprived,0.0,False,0.0
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Base,Quintile 5 - 20% least deprived,300.0,False,300
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Very strongly,Quintile 5 - 20% least deprived,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Quintile 5 - 20% least deprived,,True,[u]
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Quintile 5 - 20% least deprived,,True,[u]
@@ -4295,6 +4427,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,All,0.025,False,0.025
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,All,0.002,False,0.002
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Answer,Base,All,230.0,False,230
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,All,0.322,False,0.322
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,All,0.434,False,0.434
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,All,0.198,False,0.198
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,All,0.045,False,0.045
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,All,0.002,False,0.002
+24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Answer,Base,All,740.0,False,740
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Very strongly,All,0.3,False,0.3
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,All,0.473,False,0.473
 24,Strength of feeling of belonging to community by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Answer,Not very strongly,All,0.171,False,0.171
@@ -4487,6 +4625,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Owner occupied,0.017,False,0.017
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Owner occupied,0.0,False,0.0
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Base,Owner occupied,180.0,False,180
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Owner occupied,0.376,False,0.376
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Owner occupied,0.416,False,0.416
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Owner occupied,0.184,False,0.184
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Owner occupied,0.023,False,0.023
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Owner occupied,0.0,False,0.0
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Base,Owner occupied,440.0,False,440
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Very strongly,Owner occupied,0.344,False,0.344
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Owner occupied,0.469,False,0.469
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Owner occupied,0.138,False,0.138
@@ -4679,6 +4823,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Social rented,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Social rented,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Base,Social rented,30.0,False,30
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Social rented,0.315,False,0.315
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Social rented,0.368,False,0.368
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Social rented,0.225,False,0.225
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Social rented,0.086,False,0.086
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Social rented,0.007,False,0.007
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Base,Social rented,120.0,False,120
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Very strongly,Social rented,0.284,False,0.284
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Social rented,0.415,False,0.415
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Social rented,0.226,False,0.226
@@ -4871,6 +5021,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Private rented,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Private rented,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Base,Private rented,10.0,False,10
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Private rented,0.198,False,0.198
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Private rented,0.54,False,0.54
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Private rented,0.2,False,0.2
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Private rented,0.062,False,0.062
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Private rented,0.0,False,0.0
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Base,Private rented,160.0,False,160
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Very strongly,Private rented,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Private rented,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Private rented,,True,[u]
@@ -5063,6 +5219,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Other,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Other,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Base,Other,0.0,False,0
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Other,,True,[u]
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Other,,True,[u]
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Other,,True,[u]
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Other,,True,[u]
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Other,,True,[u]
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Base,Other,10.0,False,10
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Very strongly,Other,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Other,,True,[u]
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Other,,True,[u]
@@ -5255,6 +5417,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,All,0.025,False,0.025
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,All,0.002,False,0.002
 25,Strength of feeling of belonging to community by tenure,S12000011,East Renfrewshire,Council Areas,Answer,Base,All,230.0,False,230
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,All,0.322,False,0.322
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,All,0.434,False,0.434
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,All,0.198,False,0.198
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,All,0.045,False,0.045
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,All,0.002,False,0.002
+25,Strength of feeling of belonging to community by tenure,S12000036,City of Edinburgh,Council Areas,Answer,Base,All,740.0,False,740
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Very strongly,All,0.3,False,0.3
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,All,0.473,False,0.473
 25,Strength of feeling of belonging to community by tenure,S12000014,Falkirk,Council Areas,Answer,Not very strongly,All,0.171,False,0.171
@@ -5447,6 +5615,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Disabled,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Disabled,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Base,Disabled,40.0,False,40
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Disabled,0.296,False,0.296
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Disabled,0.469,False,0.469
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Disabled,0.184,False,0.184
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Disabled,0.047,False,0.047
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Disabled,0.004,False,0.004
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Base,Disabled,210.0,False,210
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Very strongly,Disabled,0.345,False,0.345
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Disabled,0.332,False,0.332
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Disabled,0.248,False,0.248
@@ -5639,6 +5813,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Non disabled,0.023,False,0.023
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Non disabled,0.0,False,0.0
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Base,Non disabled,190.0,False,190
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Non disabled,0.331,False,0.331
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Non disabled,0.422,False,0.422
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Non disabled,0.203,False,0.203
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Non disabled,0.045,False,0.045
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Non disabled,0.0,False,0.0
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Base,Non disabled,530.0,False,530
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Very strongly,Non disabled,0.284,False,0.284
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Non disabled,0.522,False,0.522
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Non disabled,0.143,False,0.143
@@ -5831,6 +6011,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Don't know,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Don't know,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Base,Don't know,0.0,False,0
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Don't know,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Don't know,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Don't know,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Don't know,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Don't know,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Base,Don't know,0.0,False,0
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Very strongly,Don't know,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Don't know,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Don't know,,True,[u]
@@ -6023,6 +6209,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Refusal,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Refusal,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Base,Refusal,0.0,False,0
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Refusal,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Refusal,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Refusal,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Refusal,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Refusal,,True,[u]
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Base,Refusal,0.0,False,0
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Very strongly,Refusal,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Refusal,,True,[u]
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Refusal,,True,[u]
@@ -6215,6 +6407,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,All,0.025,False,0.025
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,All,0.002,False,0.002
 26,Strength of feeling of belonging to community by disability,S12000011,East Renfrewshire,Council Areas,Answer,Base,All,230.0,False,230
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,All,0.322,False,0.322
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,All,0.434,False,0.434
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,All,0.198,False,0.198
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,All,0.045,False,0.045
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,All,0.002,False,0.002
+26,Strength of feeling of belonging to community by disability,S12000036,City of Edinburgh,Council Areas,Answer,Base,All,740.0,False,740
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Very strongly,All,0.3,False,0.3
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,All,0.473,False,0.473
 26,Strength of feeling of belonging to community by disability,S12000014,Falkirk,Council Areas,Answer,Not very strongly,All,0.171,False,0.171
@@ -6407,6 +6605,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Large urban areas,0.028,False,0.028
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Large urban areas,0.003,False,0.003
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Base,Large urban areas,200.0,False,200
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Large urban areas,0.329,False,0.329
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Large urban areas,0.429,False,0.429
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Large urban areas,0.196,False,0.196
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Large urban areas,0.044,False,0.044
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Large urban areas,0.002,False,0.002
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Base,Large urban areas,710.0,False,710
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Very strongly,Large urban areas,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Large urban areas,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Large urban areas,,True,[u]
@@ -6599,6 +6803,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Other urban areas,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Other urban areas,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Base,Other urban areas,0.0,False,0
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Other urban areas,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Other urban areas,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Other urban areas,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Other urban areas,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Other urban areas,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Base,Other urban areas,10.0,False,10
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Very strongly,Other urban areas,0.288,False,0.288
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Other urban areas,0.487,False,0.487
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Other urban areas,0.171,False,0.171
@@ -6791,6 +7001,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Accessible small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Accessible small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Base,Accessible small towns,30.0,False,30
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Accessible small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Accessible small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Accessible small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Accessible small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Accessible small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Base,Accessible small towns,10.0,False,10
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Very strongly,Accessible small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Accessible small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Accessible small towns,,True,[u]
@@ -6983,6 +7199,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Remote small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Remote small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Base,Remote small towns,0.0,False,0
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Remote small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Remote small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Remote small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Remote small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Remote small towns,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Base,Remote small towns,0.0,False,0
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Very strongly,Remote small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Remote small towns,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Remote small towns,,True,[u]
@@ -7175,6 +7397,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Accessible rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Accessible rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Base,Accessible rural,0.0,False,0
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Accessible rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Accessible rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Accessible rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Accessible rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Accessible rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Base,Accessible rural,0.0,False,0
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Very strongly,Accessible rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Accessible rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Accessible rural,,True,[u]
@@ -7367,6 +7595,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,Remote rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,Remote rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Base,Remote rural,0.0,False,0
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,Remote rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,Remote rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,Remote rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,Remote rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,Remote rural,,True,[u]
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Base,Remote rural,0.0,False,0
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Very strongly,Remote rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,Remote rural,,True,[u]
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Not very strongly,Remote rural,,True,[u]
@@ -7559,6 +7793,12 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Not at all strongly,All,0.025,False,0.025
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Don't know,All,0.002,False,0.002
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Answer,Base,All,230.0,False,230
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Very strongly,All,0.322,False,0.322
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Fairly strongly,All,0.434,False,0.434
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not very strongly,All,0.198,False,0.198
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Not at all strongly,All,0.045,False,0.045
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Don't know,All,0.002,False,0.002
+27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Answer,Base,All,740.0,False,740
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Very strongly,All,0.3,False,0.3
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Fairly strongly,All,0.473,False,0.473
 27,Strength of feeling of belonging to community by six fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Answer,Not very strongly,All,0.171,False,0.171

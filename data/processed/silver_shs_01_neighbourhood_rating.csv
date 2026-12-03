@@ -83,6 +83,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,1999/2000,0.019,False,0.019
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,1999/2000,0.001,False,0.001
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,1999/2000,450.0,False,450
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,1999/2000,0.92,False,0.92
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,1999/2000,0.525,False,0.525
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,1999/2000,0.395,False,0.395
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,1999/2000,0.049,False,0.049
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,1999/2000,0.029,False,0.029
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,1999/2000,0.002,False,0.002
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,1999/2000,2340.0,False,2340
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,1999/2000,0.916,False,0.916
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,1999/2000,0.501,False,0.501
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,1999/2000,0.414,False,0.414
@@ -307,6 +314,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2001/2002,0.003,False,0.003
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2001/2002,0.004,False,0.004
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2001/2002,510.0,False,510
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2001/2002,0.932,False,0.932
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2001/2002,0.542,False,0.542
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2001/2002,0.39,False,0.39
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2001/2002,0.043,False,0.043
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2001/2002,0.025,False,0.025
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2001/2002,0.0,False,0.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2001/2002,2230.0,False,2230
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2001/2002,0.925,False,0.925
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2001/2002,0.452,False,0.452
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2001/2002,0.473,False,0.473
@@ -531,6 +545,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2003/2004,0.011,False,0.011
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2003/2004,0.001,False,0.001
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2003/2004,570.0,False,570
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2003/2004,0.939,False,0.939
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2003/2004,0.527,False,0.527
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2003/2004,0.412,False,0.412
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2003/2004,0.038,False,0.038
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2003/2004,0.016,False,0.016
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2003/2004,0.006,False,0.006
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2003/2004,2310.0,False,2310
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2003/2004,0.92,False,0.92
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2003/2004,0.458,False,0.458
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2003/2004,0.462,False,0.462
@@ -755,6 +776,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2005/2006,0.005,False,0.005
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2005/2006,0.001,False,0.001
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2005/2006,490.0,False,490
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2005/2006,0.93,False,0.93
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2005/2006,0.465,False,0.465
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2005/2006,0.465,False,0.465
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2005/2006,0.049,False,0.049
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2005/2006,0.018,False,0.018
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2005/2006,0.003,False,0.003
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2005/2006,2370.0,False,2370
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2005/2006,0.912,False,0.912
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2005/2006,0.446,False,0.446
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2005/2006,0.465,False,0.465
@@ -979,6 +1007,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2007/2008,0.013,False,0.013
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2007/2008,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2007/2008,340.0,False,340
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2007/2008,0.924,False,0.924
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2007/2008,0.504,False,0.504
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2007/2008,0.421,False,0.421
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2007/2008,0.049,False,0.049
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2007/2008,0.025,False,0.025
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2007/2008,0.002,False,0.002
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2007/2008,1420.0,False,1420
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2007/2008,0.913,False,0.913
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2007/2008,0.512,False,0.512
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2007/2008,0.4,False,0.4
@@ -1203,6 +1238,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2009/2010,0.008,False,0.008
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2009/2010,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2009/2010,450.0,False,450
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2009/2010,0.937,False,0.937
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2009/2010,0.563,False,0.563
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2009/2010,0.374,False,0.374
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2009/2010,0.047,False,0.047
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2009/2010,0.012,False,0.012
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2009/2010,0.004,False,0.004
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2009/2010,1950.0,False,1950
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2009/2010,0.947,False,0.947
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2009/2010,0.518,False,0.518
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2009/2010,0.429,False,0.429
@@ -1427,6 +1469,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2011.0,0.015,False,0.015
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2011.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2011.0,210.0,False,210.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2011.0,0.943,False,0.943
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2011.0,0.54,False,0.54
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2011.0,0.403,False,0.403
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2011.0,0.044,False,0.044
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2011.0,0.012,False,0.012
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2011.0,0.001,False,0.001
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2011.0,980.0,False,980.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2011.0,0.968,False,0.968
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2011.0,0.569,False,0.569
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2011.0,0.399,False,0.399
@@ -1651,6 +1700,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2012.0,0.002,False,0.002
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2012.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2012.0,210.0,False,210.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2012.0,0.949,False,0.949
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2012.0,0.524,False,0.524
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2012.0,0.425,False,0.425
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2012.0,0.038,False,0.038
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2012.0,0.011,False,0.011
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2012.0,0.002,False,0.002
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2012.0,720.0,False,720.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2012.0,0.954,False,0.954
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2012.0,0.512,False,0.512
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2012.0,0.442,False,0.442
@@ -1875,6 +1931,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2013.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2013.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2013.0,260.0,False,260.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2013.0,0.947,False,0.947
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2013.0,0.493,False,0.493
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2013.0,0.454,False,0.454
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2013.0,0.047,False,0.047
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2013.0,0.003,False,0.003
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2013.0,0.003,False,0.003
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2013.0,750.0,False,750.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2013.0,0.936,False,0.936
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2013.0,0.521,False,0.521
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2013.0,0.415,False,0.415
@@ -2099,6 +2162,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2014.0,0.015,False,0.015
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2014.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2014.0,220.0,False,220.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2014.0,0.933,False,0.933
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2014.0,0.464,False,0.464
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2014.0,0.469,False,0.469
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2014.0,0.044,False,0.044
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2014.0,0.018,False,0.018
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2014.0,0.005,False,0.005
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2014.0,710.0,False,710.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2014.0,0.958,False,0.958
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2014.0,0.504,False,0.504
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2014.0,0.454,False,0.454
@@ -2323,6 +2393,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2015.0,0.003,False,0.003
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2015.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2015.0,260.0,False,260.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2015.0,0.966,False,0.966
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2015.0,0.534,False,0.534
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2015.0,0.432,False,0.432
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2015.0,0.024,False,0.024
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2015.0,0.008,False,0.008
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2015.0,0.003,False,0.003
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2015.0,630.0,False,630.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2015.0,0.949,False,0.949
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2015.0,0.565,False,0.565
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2015.0,0.384,False,0.384
@@ -2547,6 +2624,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2016.0,0.004,False,0.004
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2016.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2016.0,230.0,False,230.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2016.0,0.942,False,0.942
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2016.0,0.521,False,0.521
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2016.0,0.421,False,0.421
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2016.0,0.044,False,0.044
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2016.0,0.011,False,0.011
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2016.0,0.003,False,0.003
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2016.0,720.0,False,720.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2016.0,0.962,False,0.962
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2016.0,0.657,False,0.657
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2016.0,0.305,False,0.305
@@ -2771,6 +2855,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2017.0,0.01,False,0.01
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2017.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2017.0,230.0,False,230.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2017.0,0.964,False,0.964
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2017.0,0.558,False,0.558
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2017.0,0.406,False,0.406
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2017.0,0.024,False,0.024
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2017.0,0.013,False,0.013
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2017.0,0.0,False,0.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2017.0,700.0,False,700.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2017.0,0.954,False,0.954
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2017.0,0.551,False,0.551
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2017.0,0.403,False,0.403
@@ -2995,6 +3086,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2018.0,0.002,False,0.002
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2018.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2018.0,250.0,False,250.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2018.0,0.958,False,0.958
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2018.0,0.591,False,0.591
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2018.0,0.367,False,0.367
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2018.0,0.033,False,0.033
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2018.0,0.009,False,0.009
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2018.0,0.0,False,0.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2018.0,780.0,False,780.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2018.0,0.961,False,0.961
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2018.0,0.479,False,0.479
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2018.0,0.482,False,0.482
@@ -3219,6 +3317,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2019.0,0.002,False,0.002
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2019.0,0.003,False,0.003
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2019.0,240.0,False,240.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2019.0,0.951,False,0.951
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2019.0,0.589,False,0.589
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2019.0,0.362,False,0.362
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2019.0,0.038,False,0.038
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2019.0,0.011,False,0.011
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2019.0,0.0,False,0.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2019.0,840.0,False,840.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2019.0,0.962,False,0.962
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2019.0,0.558,False,0.558
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2019.0,0.404,False,0.404
@@ -3443,6 +3548,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2022.0,0.014,False,0.014
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2022.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2022.0,230.0,False,230.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2022.0,0.959,False,0.959
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2022.0,0.519,False,0.519
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2022.0,0.44,False,0.44
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2022.0,0.033,False,0.033
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2022.0,0.008,False,0.008
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2022.0,0.001,False,0.001
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2022.0,1010.0,False,1010.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2022.0,0.964,False,0.964
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2022.0,0.58,False,0.58
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2022.0,0.384,False,0.384
@@ -3667,6 +3779,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2023.0,0.003,False,0.003
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2023.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2023.0,210.0,False,210.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2023.0,0.954,False,0.954
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2023.0,0.567,False,0.567
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2023.0,0.387,False,0.387
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2023.0,0.036,False,0.036
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2023.0,0.009,False,0.009
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2023.0,0.001,False,0.001
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2023.0,830.0,False,830.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2023.0,0.924,False,0.924
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2023.0,0.487,False,0.487
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2023.0,0.437,False,0.437
@@ -3891,6 +4010,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2024.0,0.01,False,0.01
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2024.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2024.0,210.0,False,210.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2024.0,0.95,False,0.95
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2024.0,0.588,False,0.588
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2024.0,0.362,False,0.362
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2024.0,0.045,False,0.045
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2024.0,0.005,False,0.005
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2024.0,0.0,False,0.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2024.0,750.0,False,750.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2024.0,0.893,False,0.893
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2024.0,0.409,False,0.409
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2024.0,0.484,False,0.484
@@ -4115,6 +4241,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,2025.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,2025.0,0.0,False,0.0
 1,Rating of neighbourhood as a place to live by year,S12000011,East Renfrewshire,Council Areas,Rating,Base,2025.0,230.0,False,230.0
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,2025.0,0.955,False,0.955
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very good,2025.0,0.598,False,0.598
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,2025.0,0.357,False,0.357
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,2025.0,0.036,False,0.036
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,2025.0,0.008,False,0.008
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,2025.0,0.001,False,0.001
+1,Rating of neighbourhood as a place to live by year,S12000036,City of Edinburgh,Council Areas,Rating,Base,2025.0,740.0,False,740.0
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,2025.0,0.927,False,0.927
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Very good,2025.0,0.446,False,0.446
 1,Rating of neighbourhood as a place to live by year,S12000014,Falkirk,Council Areas,Rating,Fairly good,2025.0,0.482,False,0.482
@@ -4339,6 +4472,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Large urban areas,0.0,False,0.0
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Large urban areas,0.0,False,0.0
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Large urban areas,200.0,False,200
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Large urban areas,0.953,False,0.953
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Large urban areas,0.603,False,0.603
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Large urban areas,0.35,False,0.35
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Large urban areas,0.038,False,0.038
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Large urban areas,0.009,False,0.009
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Large urban areas,0.001,False,0.001
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Large urban areas,710.0,False,710
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Large urban areas,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Large urban areas,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Large urban areas,,True,[u]
@@ -4563,6 +4703,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Other urban areas,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Other urban areas,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Other urban areas,0.0,False,0
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Other urban areas,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Other urban areas,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Other urban areas,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Other urban areas,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Other urban areas,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Other urban areas,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Other urban areas,10.0,False,10
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Other urban areas,0.932,False,0.932
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Other urban areas,0.456,False,0.456
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Other urban areas,0.476,False,0.476
@@ -4787,6 +4934,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Accessible small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Accessible small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Accessible small towns,30.0,False,30
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Accessible small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Accessible small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Accessible small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Accessible small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Accessible small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Accessible small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Accessible small towns,10.0,False,10
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Accessible small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Accessible small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Accessible small towns,,True,[u]
@@ -5011,6 +5165,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Remote small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Remote small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Remote small towns,0.0,False,0
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Remote small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Remote small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Remote small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Remote small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Remote small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Remote small towns,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Remote small towns,0.0,False,0
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Remote small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Remote small towns,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Remote small towns,,True,[u]
@@ -5235,6 +5396,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Accessible rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Accessible rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Accessible rural,0.0,False,0
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Accessible rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Accessible rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Accessible rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Accessible rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Accessible rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Accessible rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Accessible rural,0.0,False,0
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Accessible rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Accessible rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Accessible rural,,True,[u]
@@ -5459,6 +5627,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Remote rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Remote rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Remote rural,0.0,False,0
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Remote rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Remote rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Remote rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Remote rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Remote rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Remote rural,,True,[u]
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Remote rural,0.0,False,0
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Remote rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Remote rural,,True,[u]
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Remote rural,,True,[u]
@@ -5683,6 +5858,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 2,Rating of neighbourhood as a place to live by six-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -5907,6 +6089,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Rest of Scotland,0.0,False,0.0
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Rest of Scotland,0.0,False,0.0
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Rest of Scotland,220.0,False,220
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Rest of Scotland,0.954,False,0.954
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Rest of Scotland,0.6,False,0.6
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Rest of Scotland,0.354,False,0.354
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Rest of Scotland,0.036,False,0.036
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Rest of Scotland,0.008,False,0.008
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Rest of Scotland,0.001,False,0.001
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Rest of Scotland,730.0,False,730
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Rest of Scotland,0.933,False,0.933
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Rest of Scotland,0.455,False,0.455
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Rest of Scotland,0.478,False,0.478
@@ -6131,6 +6320,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Rural Scotland,,True,[u]
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Rural Scotland,,True,[u]
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,Rural Scotland,0.0,False,0
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Rural Scotland,,True,[u]
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Rural Scotland,,True,[u]
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Rural Scotland,,True,[u]
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Rural Scotland,,True,[u]
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Rural Scotland,,True,[u]
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Rural Scotland,,True,[u]
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,Rural Scotland,0.0,False,0
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Rural Scotland,,True,[u]
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,Rural Scotland,,True,[u]
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,Rural Scotland,,True,[u]
@@ -6355,6 +6551,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 3,Rating of neighbourhood as a place to live by two-fold Urban Rural Classification,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -6579,6 +6782,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 1 - 10% most deprived,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 1 - 10% most deprived,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 1 - 10% most deprived,0.0,False,0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 1 - 10% most deprived,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 1 - 10% most deprived,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 1 - 10% most deprived,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 1 - 10% most deprived,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 1 - 10% most deprived,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 1 - 10% most deprived,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 1 - 10% most deprived,30.0,False,30
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 1 - 10% most deprived,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 1 - 10% most deprived,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 1 - 10% most deprived,,True,[u]
@@ -6803,6 +7013,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 2,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 2,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 2,10.0,False,10
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 2,0.792,False,0.792
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 2,0.282,False,0.282
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 2,0.509,False,0.509
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 2,0.18,False,0.18
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 2,0.029,False,0.029
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 2,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 2,60.0,False,60
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 2,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 2,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 2,,True,[u]
@@ -7027,6 +7244,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 3,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 3,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 3,10.0,False,10
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 3,0.86,False,0.86
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 3,0.379,False,0.379
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 3,0.481,False,0.481
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 3,0.107,False,0.107
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 3,0.034,False,0.034
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 3,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 3,50.0,False,50
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 3,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 3,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 3,,True,[u]
@@ -7251,6 +7475,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 4,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 4,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 4,20.0,False,20
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 4,0.939,False,0.939
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 4,0.507,False,0.507
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 4,0.433,False,0.433
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 4,0.052,False,0.052
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 4,0.009,False,0.009
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 4,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 4,60.0,False,60
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 4,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 4,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 4,,True,[u]
@@ -7475,6 +7706,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 5,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 5,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 5,20.0,False,20
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 5,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 5,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 5,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 5,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 5,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 5,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 5,50.0,False,50
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 5,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 5,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 5,,True,[u]
@@ -7699,6 +7937,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 6,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 6,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 6,0.0,False,0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 6,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 6,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 6,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 6,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 6,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 6,,True,[u]
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 6,30.0,False,30
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 6,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 6,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 6,,True,[u]
@@ -7923,6 +8168,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 7,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 7,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 7,30.0,False,30
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 7,0.95,False,0.95
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 7,0.487,False,0.487
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 7,0.463,False,0.463
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 7,0.044,False,0.044
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 7,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 7,0.006,False,0.006
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 7,90.0,False,90
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 7,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 7,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 7,,True,[u]
@@ -8147,6 +8399,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 8,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 8,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 8,30.0,False,30
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 8,1.0,False,1.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 8,0.755,False,0.755
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 8,0.245,False,0.245
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 8,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 8,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 8,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 8,60.0,False,60
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 8,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 8,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 8,,True,[u]
@@ -8371,6 +8630,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 9,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 9,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 9,40.0,False,40
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 9,0.991,False,0.991
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 9,0.804,False,0.804
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 9,0.187,False,0.187
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 9,0.009,False,0.009
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 9,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 9,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 9,80.0,False,80
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 9,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 9,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 9,,True,[u]
@@ -8595,6 +8861,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Decile 10 - 10% least deprived,0.0,False,0.0
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Decile 10 - 10% least deprived,0.0,False,0.0
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Decile 10 - 10% least deprived,70.0,False,70
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Decile 10 - 10% least deprived,1.0,False,1.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Decile 10 - 10% least deprived,0.793,False,0.793
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Decile 10 - 10% least deprived,0.207,False,0.207
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Decile 10 - 10% least deprived,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Decile 10 - 10% least deprived,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Decile 10 - 10% least deprived,0.0,False,0.0
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Decile 10 - 10% least deprived,220.0,False,220
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Decile 10 - 10% least deprived,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,Decile 10 - 10% least deprived,,True,[u]
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Decile 10 - 10% least deprived,,True,[u]
@@ -8819,6 +9092,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 4,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation deciles,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -9043,6 +9323,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Quintile 1 - 20% most deprived,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Quintile 1 - 20% most deprived,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Quintile 1 - 20% most deprived,10.0,False,10
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Quintile 1 - 20% most deprived,0.816,False,0.816
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Quintile 1 - 20% most deprived,0.241,False,0.241
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Quintile 1 - 20% most deprived,0.575,False,0.575
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Quintile 1 - 20% most deprived,0.136,False,0.136
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Quintile 1 - 20% most deprived,0.047,False,0.047
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Quintile 1 - 20% most deprived,0.0,False,0.0
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Quintile 1 - 20% most deprived,90.0,False,90
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Quintile 1 - 20% most deprived,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very good,Quintile 1 - 20% most deprived,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Quintile 1 - 20% most deprived,,True,[u]
@@ -9267,6 +9554,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Quintile 2,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Quintile 2,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Quintile 2,20.0,False,20
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Quintile 2,0.902,False,0.902
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Quintile 2,0.448,False,0.448
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Quintile 2,0.455,False,0.455
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Quintile 2,0.077,False,0.077
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Quintile 2,0.02,False,0.02
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Quintile 2,0.0,False,0.0
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Quintile 2,120.0,False,120
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Quintile 2,0.915,False,0.915
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very good,Quintile 2,0.387,False,0.387
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Quintile 2,0.528,False,0.528
@@ -9491,6 +9785,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Quintile 3,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Quintile 3,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Quintile 3,20.0,False,20
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Quintile 3,0.973,False,0.973
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Quintile 3,0.418,False,0.418
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Quintile 3,0.555,False,0.555
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Quintile 3,0.027,False,0.027
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Quintile 3,0.0,False,0.0
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Quintile 3,0.0,False,0.0
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Quintile 3,80.0,False,80
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Quintile 3,0.929,False,0.929
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very good,Quintile 3,0.402,False,0.402
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Quintile 3,0.528,False,0.528
@@ -9715,6 +10016,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Quintile 4,0.0,False,0.0
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Quintile 4,0.0,False,0.0
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Quintile 4,60.0,False,60
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Quintile 4,0.972,False,0.972
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Quintile 4,0.603,False,0.603
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Quintile 4,0.368,False,0.368
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Quintile 4,0.025,False,0.025
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Quintile 4,0.0,False,0.0
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Quintile 4,0.003,False,0.003
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Quintile 4,150.0,False,150
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Quintile 4,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very good,Quintile 4,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Quintile 4,,True,[u]
@@ -9939,6 +10247,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Quintile 5 - 20% least deprived,0.0,False,0.0
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Quintile 5 - 20% least deprived,0.0,False,0.0
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Base,Quintile 5 - 20% least deprived,110.0,False,110
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Quintile 5 - 20% least deprived,0.998,False,0.998
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Quintile 5 - 20% least deprived,0.796,False,0.796
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Quintile 5 - 20% least deprived,0.201,False,0.201
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Quintile 5 - 20% least deprived,0.002,False,0.002
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Quintile 5 - 20% least deprived,0.0,False,0.0
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Quintile 5 - 20% least deprived,0.0,False,0.0
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Base,Quintile 5 - 20% least deprived,300.0,False,300
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Quintile 5 - 20% least deprived,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very good,Quintile 5 - 20% least deprived,,True,[u]
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Fairly good,Quintile 5 - 20% least deprived,,True,[u]
@@ -10163,6 +10478,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 5,Rating of neighbourhood as a place to live by Scottish Index of Multiple Deprivation quintiles,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -10387,6 +10709,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Male,0.0,False,0.0
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Male,0.0,False,0.0
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Base,Male,90.0,False,90
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Male,0.963,False,0.963
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Male,0.609,False,0.609
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Male,0.354,False,0.354
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Male,0.034,False,0.034
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Male,0.003,False,0.003
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Male,0.0,False,0.0
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Base,Male,330.0,False,330
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Male,0.92,False,0.92
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very good,Male,0.406,False,0.406
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Fairly good,Male,0.514,False,0.514
@@ -10611,6 +10940,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Female,0.0,False,0.0
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Female,0.0,False,0.0
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Base,Female,130.0,False,130
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Female,0.947,False,0.947
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Female,0.593,False,0.593
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Female,0.355,False,0.355
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Female,0.038,False,0.038
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Female,0.013,False,0.013
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Female,0.001,False,0.001
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Base,Female,400.0,False,400
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Female,0.934,False,0.934
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very good,Female,0.484,False,0.484
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Fairly good,Female,0.45,False,0.45
@@ -10835,6 +11171,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Prefer not to say,,True,[u]
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Prefer not to say,,True,[u]
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Base,Prefer not to say,0.0,False,0
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Prefer not to say,,True,[u]
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Prefer not to say,,True,[u]
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Prefer not to say,,True,[u]
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Prefer not to say,,True,[u]
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Prefer not to say,,True,[u]
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Prefer not to say,,True,[u]
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Base,Prefer not to say,0.0,False,0
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Prefer not to say,,True,[u]
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very good,Prefer not to say,,True,[u]
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Fairly good,Prefer not to say,,True,[u]
@@ -11059,6 +11402,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 6,Rating of neighbourhood as a place to live by sex,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+6,Rating of neighbourhood as a place to live by sex,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 6,Rating of neighbourhood as a place to live by sex,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -11283,6 +11633,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,16 to 24,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,16 to 24,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,16 to 24,20.0,False,20
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,16 to 24,0.974,False,0.974
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,16 to 24,0.607,False,0.607
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,16 to 24,0.368,False,0.368
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,16 to 24,0.026,False,0.026
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,16 to 24,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,16 to 24,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,16 to 24,50.0,False,50
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,16 to 24,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,16 to 24,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,16 to 24,,True,[u]
@@ -11507,6 +11864,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,25 to 34,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,25 to 34,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,25 to 34,20.0,False,20
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,25 to 34,0.968,False,0.968
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,25 to 34,0.542,False,0.542
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,25 to 34,0.426,False,0.426
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,25 to 34,0.029,False,0.029
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,25 to 34,0.004,False,0.004
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,25 to 34,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,25 to 34,160.0,False,160
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,25 to 34,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,25 to 34,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,25 to 34,,True,[u]
@@ -11731,6 +12095,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,35 to 44,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,35 to 44,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,35 to 44,40.0,False,40
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,35 to 44,0.932,False,0.932
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,35 to 44,0.543,False,0.543
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,35 to 44,0.389,False,0.389
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,35 to 44,0.055,False,0.055
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,35 to 44,0.009,False,0.009
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,35 to 44,0.004,False,0.004
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,35 to 44,140.0,False,140
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,35 to 44,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,35 to 44,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,35 to 44,,True,[u]
@@ -11955,6 +12326,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,45 to 54,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,45 to 54,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,45 to 54,30.0,False,30
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,45 to 54,0.971,False,0.971
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,45 to 54,0.555,False,0.555
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,45 to 54,0.416,False,0.416
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,45 to 54,0.029,False,0.029
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,45 to 54,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,45 to 54,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,45 to 54,100.0,False,100
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,45 to 54,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,45 to 54,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,45 to 54,,True,[u]
@@ -12179,6 +12557,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,55 to 64,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,55 to 64,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,55 to 64,30.0,False,30
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,55 to 64,0.894,False,0.894
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,55 to 64,0.657,False,0.657
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,55 to 64,0.237,False,0.237
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,55 to 64,0.073,False,0.073
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,55 to 64,0.033,False,0.033
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,55 to 64,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,55 to 64,90.0,False,90
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,55 to 64,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,55 to 64,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,55 to 64,,True,[u]
@@ -12403,6 +12788,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,65 to 74,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,65 to 74,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,65 to 74,40.0,False,40
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,65 to 74,0.986,False,0.986
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,65 to 74,0.667,False,0.667
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,65 to 74,0.319,False,0.319
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,65 to 74,0.014,False,0.014
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,65 to 74,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,65 to 74,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,65 to 74,100.0,False,100
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,65 to 74,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,65 to 74,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,65 to 74,,True,[u]
@@ -12627,6 +13019,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,75 and over,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,75 and over,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,75 and over,40.0,False,40
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,75 and over,0.966,False,0.966
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,75 and over,0.756,False,0.756
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,75 and over,0.21,False,0.21
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,75 and over,0.017,False,0.017
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,75 and over,0.017,False,0.017
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,75 and over,0.0,False,0.0
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,75 and over,90.0,False,90
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,75 and over,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,75 and over,,True,[u]
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,75 and over,,True,[u]
@@ -12851,6 +13250,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 7,Rating of neighbourhood as a place to live by age (National Indicator breakdowns),S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -13075,6 +13481,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,16 to 24,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,16 to 24,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Base,16 to 24,20.0,False,20
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,16 to 24,0.974,False,0.974
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very good,16 to 24,0.607,False,0.607
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,16 to 24,0.368,False,0.368
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,16 to 24,0.026,False,0.026
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,16 to 24,0.0,False,0.0
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,16 to 24,0.0,False,0.0
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Base,16 to 24,50.0,False,50
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,16 to 24,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very good,16 to 24,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Fairly good,16 to 24,,True,[u]
@@ -13299,6 +13712,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,25 to 34,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,25 to 34,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Base,25 to 34,20.0,False,20
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,25 to 34,0.968,False,0.968
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very good,25 to 34,0.542,False,0.542
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,25 to 34,0.426,False,0.426
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,25 to 34,0.029,False,0.029
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,25 to 34,0.004,False,0.004
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,25 to 34,0.0,False,0.0
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Base,25 to 34,160.0,False,160
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,25 to 34,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very good,25 to 34,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Fairly good,25 to 34,,True,[u]
@@ -13523,6 +13943,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,35 to 44,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,35 to 44,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Base,35 to 44,40.0,False,40
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,35 to 44,0.932,False,0.932
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very good,35 to 44,0.543,False,0.543
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,35 to 44,0.389,False,0.389
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,35 to 44,0.055,False,0.055
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,35 to 44,0.009,False,0.009
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,35 to 44,0.004,False,0.004
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Base,35 to 44,140.0,False,140
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,35 to 44,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very good,35 to 44,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Fairly good,35 to 44,,True,[u]
@@ -13747,6 +14174,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,45 to 59,0.0,False,0.0
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,45 to 59,0.0,False,0.0
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Base,45 to 59,50.0,False,50
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,45 to 59,0.96,False,0.96
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very good,45 to 59,0.595,False,0.595
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,45 to 59,0.365,False,0.365
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,45 to 59,0.037,False,0.037
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,45 to 59,0.003,False,0.003
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,45 to 59,0.0,False,0.0
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Base,45 to 59,160.0,False,160
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,45 to 59,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very good,45 to 59,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Fairly good,45 to 59,,True,[u]
@@ -13971,6 +14405,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,60 to 74,0.0,False,0.0
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,60 to 74,0.0,False,0.0
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Base,60 to 74,50.0,False,50
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,60 to 74,0.929,False,0.929
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very good,60 to 74,0.661,False,0.661
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,60 to 74,0.268,False,0.268
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,60 to 74,0.047,False,0.047
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,60 to 74,0.024,False,0.024
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,60 to 74,0.0,False,0.0
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Base,60 to 74,130.0,False,130
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,60 to 74,0.912,False,0.912
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very good,60 to 74,0.479,False,0.479
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Fairly good,60 to 74,0.433,False,0.433
@@ -14195,6 +14636,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,75 and over,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,75 and over,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Base,75 and over,40.0,False,40
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,75 and over,0.966,False,0.966
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very good,75 and over,0.756,False,0.756
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,75 and over,0.21,False,0.21
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,75 and over,0.017,False,0.017
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,75 and over,0.017,False,0.017
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,75 and over,0.0,False,0.0
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Base,75 and over,90.0,False,90
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,75 and over,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very good,75 and over,,True,[u]
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Fairly good,75 and over,,True,[u]
@@ -14419,6 +14867,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 8,Rating of neighbourhood as a place to live by age,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+8,Rating of neighbourhood as a place to live by age,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 8,Rating of neighbourhood as a place to live by age,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -14643,6 +15098,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Disabled,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Disabled,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Base,Disabled,40.0,False,40
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Disabled,0.905,False,0.905
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Disabled,0.515,False,0.515
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Disabled,0.389,False,0.389
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Disabled,0.07,False,0.07
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Disabled,0.025,False,0.025
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Disabled,0.0,False,0.0
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Base,Disabled,210.0,False,210
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Disabled,0.836,False,0.836
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very good,Disabled,0.425,False,0.425
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Fairly good,Disabled,0.411,False,0.411
@@ -14867,6 +15329,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Non disabled,0.0,False,0.0
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Non disabled,0.0,False,0.0
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Base,Non disabled,190.0,False,190
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Non disabled,0.971,False,0.971
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Non disabled,0.625,False,0.625
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Non disabled,0.346,False,0.346
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Non disabled,0.026,False,0.026
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Non disabled,0.003,False,0.003
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Non disabled,0.0,False,0.0
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Base,Non disabled,530.0,False,530
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Non disabled,0.96,False,0.96
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very good,Non disabled,0.451,False,0.451
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Fairly good,Non disabled,0.509,False,0.509
@@ -15091,6 +15560,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Don't know,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Don't know,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Base,Don't know,0.0,False,0
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Don't know,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Don't know,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Don't know,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Don't know,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Don't know,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Don't know,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Base,Don't know,0.0,False,0
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Don't know,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very good,Don't know,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Fairly good,Don't know,,True,[u]
@@ -15315,6 +15791,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Refusal,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Refusal,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Base,Refusal,0.0,False,0
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Refusal,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Refusal,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Refusal,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Refusal,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Refusal,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Refusal,,True,[u]
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Base,Refusal,0.0,False,0
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Refusal,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very good,Refusal,,True,[u]
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Fairly good,Refusal,,True,[u]
@@ -15539,6 +16022,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 9,Rating of neighbourhood as a place to live by disability,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+9,Rating of neighbourhood as a place to live by disability,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 9,Rating of neighbourhood as a place to live by disability,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
@@ -15763,6 +16253,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,White,0.0,False,0.0
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,White,0.0,False,0.0
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Base,White,200.0,False,200
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,White,0.961,False,0.961
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very good,White,0.609,False,0.609
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,White,0.352,False,0.352
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,White,0.031,False,0.031
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,White,0.007,False,0.007
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,White,0.001,False,0.001
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Base,White,620.0,False,620
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,White,0.927,False,0.927
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very good,White,0.431,False,0.431
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Fairly good,White,0.495,False,0.495
@@ -15987,6 +16484,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Other Ethnic Groups,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Other Ethnic Groups,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Base,Other Ethnic Groups,20.0,False,20
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Other Ethnic Groups,0.928,False,0.928
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Other Ethnic Groups,0.546,False,0.546
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Other Ethnic Groups,0.382,False,0.382
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Other Ethnic Groups,0.059,False,0.059
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Other Ethnic Groups,0.014,False,0.014
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Other Ethnic Groups,0.0,False,0.0
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Base,Other Ethnic Groups,120.0,False,120
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Other Ethnic Groups,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very good,Other Ethnic Groups,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Fairly good,Other Ethnic Groups,,True,[u]
@@ -16211,6 +16715,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,Refused,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,Refused,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Base,Refused,0.0,False,0
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,Refused,,True,[u]
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very good,Refused,,True,[u]
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,Refused,,True,[u]
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,Refused,,True,[u]
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,Refused,,True,[u]
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,Refused,,True,[u]
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Base,Refused,0.0,False,0
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,Refused,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very good,Refused,,True,[u]
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Fairly good,Refused,,True,[u]
@@ -16435,6 +16946,13 @@ sheet_id,table_title,geography_code,geography_name,geography_type,indicator_dime
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Very poor,All,0.0,False,0.0
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,No opinion,All,0.0,False,0.0
 10,Rating of neighbourhood as a place to live by ethnicity,S12000011,East Renfrewshire,Council Areas,Rating,Base,All,230.0,False,230
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very/fairly good,All,0.955,False,0.955
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very good,All,0.598,False,0.598
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly good,All,0.357,False,0.357
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Fairly poor,All,0.036,False,0.036
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Very poor,All,0.008,False,0.008
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,No opinion,All,0.001,False,0.001
+10,Rating of neighbourhood as a place to live by ethnicity,S12000036,City of Edinburgh,Council Areas,Rating,Base,All,740.0,False,740
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very/fairly good,All,0.927,False,0.927
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Very good,All,0.446,False,0.446
 10,Rating of neighbourhood as a place to live by ethnicity,S12000014,Falkirk,Council Areas,Rating,Fairly good,All,0.482,False,0.482
