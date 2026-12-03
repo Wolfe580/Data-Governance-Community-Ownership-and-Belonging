@@ -3,11 +3,11 @@
 ## Executive Summary
 No dataset or archival record is ever a neutral mirror of reality; all recorded information carries implicit biases, both in what it captures and in what it leaves silent. Public datasets are inevitably shaped by the institutions that collect them, the boundaries used to categorize them, and the methods used to maintain them over time. While these structural limitations can be substantially mitigated by explicitly accounting for them — work that the Scottish Government and Scottish Household Survey (SHS) teams already undertake through detailed caveats on missing, suppressed, and undetermined records — new insights often emerge when established data is examined from a different disciplinary vantage point or theoretical framework.
 
-Approaching open government data through the lens of a social and ancient historian, this repository conducts an end-to-end **Data Governance & Stewardship Audit** across two aligned Scottish Government domains: **Community Ownership in Scotland (2025)** and **Community Belonging (Scottish Household Survey)**. 
+Approaching open government data through the lens of a social and ancient historian, this repository conducts an end-to-end **Data Governance & Stewardship Audit** across two aligned Scottish Government domains: **Community Ownership in Scotland (2025)** and **Community Belonging (Scottish Household Survey)**.
 
 Before cross-referencing these datasets to test a central policy question — **whether local authorities with higher concentrations of community-owned assets exhibit a stronger sense of community belonging** — the underlying records must be systematically governed. By auditing multi-source lineage, reconciling schema and temporal drift between legacy and current releases, and validating geographic and statistical rules, this project demonstrates how rigorous data stewardship safeguards analytical integrity while uncovering questions that standalone reports leave unasked.
 
-> **Project Status:** 🟢 Complete — End-to-End Bronze → Silver → Gold Governance & SQL Audit Pipeline Verified
+> **Project Status:** 🟢 Complete — End-to-End Bronze → Silver → Gold Governance & 8-Domain SQL Audit Pipeline Verified
 
 ---
 ## Context & Methodological Boundaries
@@ -78,16 +78,16 @@ All source materials are published by the Scottish Government under the Open Gov
 
 ## Executive Audit & Analytical Summary
 
-### 1. Data Quality & Governance Scorecard (`src/quality_checks.sql`)
+### 1. Data Quality & Sample Coverage Scorecard (`src/quality_checks.sql`)
 Automated DuckDB SQL assertions executed across **78,040 SHS 2025 cells** and **33 ownership geographies** (`32 Councils + Scotland`):
 * **100% Structural Integrity (`PASS`):** Zero orphaned GSS `geography_code` keys (`RI-01`, `RI-02`), zero domain bound violations (`DM-01`–`DM-03`), and zero unparsed nulls in non-suppressed records (`CM-01`) after remediating an inverted naming mismatch (`"Edinburgh, City of"` → `S12000036`).
 * **Open Data Portal Staleness (`WARN`):** Verified a **6-year lag** on `data.gov.scot` Community Belonging (`2019` vs. `2025`) and a **1-year lag + historical baseline drift** on `data.gov.scot` Community Ownership (`2024` vs. `2025`).
-* **Subgroup Disclosure Redaction (`[u]`):** **39.0%** of demographic cells in *Community Belonging* and **38.2%** in *Mutual Aid* are suppressed due to small sample bases—redacting **SIMD Quintile 1 (20% Most Deprived)** and **Private Renters** across **all 8 top-quartile ownership councils**.
+* **Sample Floor & Subgroup Redactions (`[u]`):** Auditing unweighted `Base` rows confirms SHS 2025 surveys **9,720 random adults (`0.2122%` of Scotland's ~4.58M `16+` population)** with a **220–250 respondent floor** in 25 of 32 councils—driving **39.0%** `[u]` suppression in *Community Belonging* (redacting `SIMD Quintile 1` in `27/32` councils, `Age 25–34` in `27/32`, and `Private Rented` in `29/32`) alongside an anomalous **11.8%** `"Don't know"` non-response rate in *Angus*.
 
-### 2. Cross-Domain Synthesis Findings (`src/gold_analysis.sql`)
-* **Rural Confounding vs. Mainland Baseline:** Nationally, community asset count correlates moderately with "very strong" belonging (**Spearman ρ = 0.558, p = 0.0009**), rising from **31.5%** (Q1) to **46.3%** (Q4). However, **excluding the six Highlands & Islands councils removes statistical significance (ρ = 0.285, p = 0.158)**, with mainland regions sharing an overlapping belonging plateau (**33.2%–34.0%**).
-* **Competing Local Drivers:** Perceived neighbourhood problems (`Sheet 31`, **ρ = -0.784, p < 0.0001**) and neighbourhood mutual aid (`Sheet 28`, **ρ = 0.726, p < 0.0001**) are substantially stronger predictors of belonging than council-wide asset counts.
-* **Persistent Tenure Gaps:** Even in Q4 high-ownership councils, social renters lag owner-occupiers by **-19.0 percentage points** (`26.6%` vs. `50.1%`), demonstrating that high aggregate asset ownership does not automatically close socio-economic cohesion divides.
+### 2. Comprehensive 8-Domain Synthesis Findings (`src/gold_analysis.sql`)
+* **Rural Confounding vs. Mainland Plateau:** Nationally, community asset count correlates moderately with "very strong" belonging (**Spearman ρ = 0.558, p = 0.0009**), rising from **31.8%** (Q1) to **46.3%** (Q4). However, **excluding the six Highlands & Islands councils removes statistical significance (ρ = 0.285, p = 0.158)**, with mainland regions sharing an overlapping belonging plateau (**33.2%–34.0%**).
+* **Grouped Domain Bundles & Composite Moderation (`R² = 0.820`):** Environmental stressors (`Neighbourhood Problems`, **β = -0.729, p < 0.0001**) and the **Composite Social Capital Index** (*Mutual Aid + Civic Action + Welcoming Places + Safety*, **β = +0.270, p = 0.0189**) explain **77.0%** of belonging variance on their own, whereas community asset ownership alone explains **16.8%** (`R² = 0.168`) and adds just **+1.2 percentage points (`ΔR² = +0.012`)** incrementally. A significant negative moderation term (**`Asset Ownership × Neighbourhood Problems: β = -0.497, p = 0.0131`**) shows community assets only coincide with high belonging where everyday local disorder is already low.
+* **Persistent Tenure & Generational Divides:** Even in Q4 high-ownership councils, social renters lag owner-occupiers by **-19.0 percentage points** (`26.6%` vs. `50.1%`), while young adults (`25–34`) trail older adults (`75+`) by **-24.6 to -31.2 pp** where reported.
 
 ---
 
@@ -95,12 +95,12 @@ Automated DuckDB SQL assertions executed across **78,040 SHS 2025 cells** and **
 * **Governance & Analytical Documentation (`docs/`):**
   * [`docs/01_provenance_and_lineage.md`](docs/01_provenance_and_lineage.md) — Upstream provenance, historical source criticism, schema drift analysis, and Mermaid lineage architecture
   * [`docs/02_business_glossary.md`](docs/02_business_glossary.md) — Canonical domain definitions, Data Owner accountability, GSS standards, and `[u]`/`[v]` stewardship rules
-  * [`docs/03_assessment_of_findings.md`](docs/03_assessment_of_findings.md) — In-depth statistical breakdown across quartiles, null-hypothesis sensitivity tests, regional overlap, competing drivers, and tenure equity gaps
-  * [`docs/04_executive_summary_and_recommendations.md`](docs/04_executive_summary_and_recommendations.md) — Executive overview, governance risk register, and actionable open-data recommendations
+  * [`docs/03_assessment_of_findings.md`](docs/03_assessment_of_findings.md) — In-depth statistical breakdown across all 8 SHS domains, domain bundles, composite moderation regression, regional overlap, and 32-council equity gaps
+  * [`docs/04_executive_summary_and_recommendations.md`](docs/04_executive_summary_and_recommendations.md) — Executive summary, governance risk register (`GR-01`–`GR-05`), and actionable open-data recommendations
 * **Metadata & Automated Audit Outputs (`metadata/` & `outputs/`):**
   * [`metadata/data_dictionary.csv`](metadata/data_dictionary.csv) — Programmatically harvested schema catalog across all 11 Silver and Gold tables
   * [`outputs/source_profile.md`](outputs/source_profile.md) — Read-only structural inventory of raw Bronze sources
   * [`outputs/governance_scorecard.md`](outputs/governance_scorecard.md) — Automated DuckDB SQL validation scorecard and subgroup suppression audit
-  * [`outputs/gold_analytical_findings.md`](outputs/gold_analytical_findings.md) — Complete statistical output tables and 32 Local Authority master matrix
+  * [`outputs/gold_analytical_findings.md`](outputs/gold_analytical_findings.md) — Complete statistical output tables, sample coverage audit, and 32 Local Authority master matrix
 * **Reproducible Python & DuckDB SQL Pipeline (`src/`):**
   * [`src/profile_sources.py`](src/profile_sources.py) → [`src/extract_silver_tables.py`](src/extract_silver_tables.py) → [`src/quality_checks.sql`](src/quality_checks.sql) / [`src/run_quality_audit.py`](src/run_quality_audit.py) → [`src/gold_analysis.sql`](src/gold_analysis.sql) / [`src/run_gold_analysis.py`](src/run_gold_analysis.py) → [`src/generate_data_dictionary.py`](src/generate_data_dictionary.py)

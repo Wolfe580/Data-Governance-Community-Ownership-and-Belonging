@@ -14,7 +14,13 @@ Gold,gold_council_ownership_cohesion,32,asset_count_quartile,BIGINT,0,False,NONE
 Gold,gold_council_ownership_cohesion,32,belonging_very_strongly,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Public (OGL v3.0),Share of adults feeling they belong 'Very strongly' to their community (SHS 2025 Sheet 21 All).
 Gold,gold_council_ownership_cohesion,32,belonging_combined_strong,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Derived Analytical,Combined share of 'Very strongly' and 'Fairly strongly' belonging (SHS 2025 Sheet 21 All).
 Gold,gold_council_ownership_cohesion,32,neighbourhood_good_pct,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Public (OGL v3.0),Share of adults rating their neighbourhood 'Very/fairly good' (SHS 2025 Sheet 6 All).
+Gold,gold_council_ownership_cohesion,32,civic_action_agree_pct,DOUBLE,0,False,NONE,UNMAPPED,Review Required,TODO: Missing business definition in semantic catalog.
+Gold,gold_council_ownership_cohesion,32,welcoming_places_agree_pct,DOUBLE,0,False,NONE,UNMAPPED,Review Required,TODO: Missing business definition in semantic catalog.
+Gold,gold_council_ownership_cohesion,32,neighbourhood_kindness_pct,DOUBLE,0,False,NONE,UNMAPPED,Review Required,TODO: Missing business definition in semantic catalog.
 Gold,gold_council_ownership_cohesion,32,avg_mutual_aid_agreement,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Derived Analytical,Mean agreement across SHS 2025 Sheet 28 neighbourhood involvement statements.
+Gold,gold_council_ownership_cohesion,32,avg_neighbourhood_problems_pct,DOUBLE,0,False,NONE,UNMAPPED,Review Required,TODO: Missing business definition in semantic catalog.
+Gold,gold_council_ownership_cohesion,32,safe_after_dark_pct,DOUBLE,0,False,NONE,UNMAPPED,Review Required,TODO: Missing business definition in semantic catalog.
+Gold,gold_council_ownership_cohesion,32,weekly_social_contact_pct,VARCHAR,32,True,NONE,UNMAPPED,Review Required,TODO: Missing business definition in semantic catalog.
 Gold,gold_council_ownership_cohesion,32,never_lonely_pct,DOUBLE,0,False,NONE,0.0 <= val <= 1.0,Public (OGL v3.0),Share of adults feeling lonely 'None or almost none of the time' (SHS 2025 Sheet 47 All).
 Silver,silver_ownership_2025_council,33,geography_code,VARCHAR,0,False,PK/FK,^S(12|92)\d{6}$,Public (OGL v3.0),Authoritative ONS/Scottish Government GSS geographic identifier (32 Councils + Scotland).
 Silver,silver_ownership_2025_council,33,geography_name,VARCHAR,0,False,UK,NOT NULL,Public (OGL v3.0),Canonical Scottish Government Local Authority or country name.

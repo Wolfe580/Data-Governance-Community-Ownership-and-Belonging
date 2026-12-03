@@ -127,10 +127,10 @@ safety_all AS (
 contact_all AS (
     SELECT
         geography_code,
-        MAX(CASE WHEN LOWER(indicator_item) LIKE 'at least once a week%' THEN numeric_value END) AS weekly_social_contact_pct
+        MAX(CASE WHEN LOWER(breakdown_category) LIKE 'at least once a week%' THEN numeric_value END) AS weekly_social_contact_pct
     FROM shs_contact
     WHERE CAST(sheet_id AS VARCHAR) = '44'
-      AND LOWER(breakdown_category) = 'all'
+      AND LOWER(indicator_item) = 'all'
     GROUP BY geography_code
 ),
 loneliness_all AS (
@@ -463,3 +463,41 @@ FROM gold_council_summary g
 JOIN pivoted_subgroups p ON g.geography_code = p.geography_code
 ORDER BY g.asset_count DESC;
 
+-- ----------------------------------------------------------------------------
+-- GOLD VIEW 8: SURVEY SAMPLE COVERAGE & ITEM NON-RESPONSE AUDIT (SHEET 21)
+-- Extracts unweighted respondent Base counts and 'Don't know' item non-response
+-- across all 32 Local Authorities and Scotland total (~0.21% of 16+ population)
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_sample_coverage_audit AS
+WITH base_counts AS (
+    SELECT
+        geography_code,
+        geography_name,
+        geography_type,
+        CAST(numeric_value AS INTEGER) AS unweighted_adult_sample
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '21'
+      AND LOWER(indicator_item) LIKE 'base%'
+      AND LOWER(breakdown_category) = 'all'
+),
+dont_know_rates AS (
+    SELECT
+        geography_code,
+        ROUND(numeric_value * 100, 1) AS item_non_response_pct
+    FROM shs_belonging
+    WHERE CAST(sheet_id AS VARCHAR) = '21'
+      AND LOWER(indicator_item) LIKE 'don%t know%'
+      AND LOWER(breakdown_category) = 'all'
+)
+SELECT
+    b.geography_code,
+    b.geography_name,
+    b.geography_type,
+    b.unweighted_adult_sample,
+    ROUND((b.unweighted_adult_sample / 4580000.0) * 100, 4) AS pct_of_scottish_adult_pop,
+    COALESCE(d.item_non_response_pct, 0.0) AS item_dont_know_pct
+FROM base_counts b
+LEFT JOIN dont_know_rates d ON b.geography_code = d.geography_code
+ORDER BY
+    CASE WHEN b.geography_type = 'Country' THEN 0 ELSE 1 END,
+    b.unweighted_adult_sample DESC;

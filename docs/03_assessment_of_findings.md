@@ -81,21 +81,49 @@ Splitting all 32 councils at the national medians (**13.5 assets** and **35.55% 
 
 ---
 
-## 6. Competing Structural Drivers: Local Environment vs. Asset Counts
-Benchmarking **Community Asset Count** head-to-head against immediate environmental and social levers (`Sheets 28, 31, 47`) clarifies what actually shapes belonging across Scottish municipalities:
+## 6. Competing Structural Drivers, Domain Bundles & Moderation Interactions
+Benchmarking **Community Asset Count** across all **eight SHS 2025 cohesion domains**—both individually (`Spearman ρ`), in thematic policy bundles (`R²`), and simultaneously via standardized OLS regression—clarifies how environmental, social, and ownership factors interact:
 
-| Explanatory Lever | Source Sheet | Pearson `r` | Spearman `ρ` | `p`-Value | Direction & Relative Strength |
+### 6a. Two-Way Interaction Matrix (All 8 Domains vs. Belonging & Asset Ownership)
+
+| Cohesion Domain & Lever | Source | Correlation vs. Belonging (`ρ`) | `p`-Value | Correlation vs. Asset Count (`ρ`) | `p`-Value |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Neighbourhood Problems (Noise, Vandalism, ASB)** | Sheet 31 (`All`) | -0.773 | **-0.784** | **< 0.0001** | **Strongest predictor (Negative)** |
-| **Neighbourhood Mutual Aid Agreement** | Sheet 28 (`All`) | +0.628 | **+0.726** | **< 0.0001** | **2nd strongest predictor (Positive)** |
+| **Neighbourhood Problems (Noise, Vandalism, ASB)** | Sheet 31 | **-0.784** | < 0.0001 | -0.400 | 0.0232 |
+| **Mutual Aid & Neighbourly Trust** | Sheet 28 | **+0.726** | < 0.0001 | +0.487 | 0.0047 |
+| **Good Neighbourhood Rating** | Sheet 6 | **+0.695** | < 0.0001 | +0.307 | 0.0871 |
+| **Perceived Safety Walking After Dark** | Sheet 38 | **+0.598** | 0.0003 | +0.487 | 0.0047 |
+| **Community Ownership: Asset Count** | Table 12a | **+0.558** | 0.0009 | +1.000 | — |
+| **Civic Action (Local People Improve Area)** | Sheet 11 | **+0.537** | 0.0015 | +0.453 | 0.0093 |
+| **Welcoming Places to Meet New People** | Sheet 11 | **+0.497** | 0.0038 | +0.374 | 0.0352 |
+| **Social Isolation: Never Lonely Share** | Sheet 47 | **+0.408** | 0.0203 | -0.050 | 0.7865 |
 
-| **Community Ownership: Asset Count (All 32)** | Table 12a | +0.410 | **+0.558** | **0.0009** | Moderate positive (Rural-anchored) |
-| **Social Isolation: Never Lonely Share** | Sheet 47 (`All`) | +0.516 | **+0.408** | **0.0203** | Moderate positive |
-| **Community Ownership: Asset Count (Excl. H&I, `n=26`)** | Table 12a | +0.286 | **+0.285** | **0.1580** | **Weak / Non-significant** |
+### 6b. Grouped Domain Bundles & Incremental Ownership Value (`ΔR²`)
+Grouping the predictors into thematic policy bundles demonstrates how much variance in "very strong" belonging each pillar explains independently and combined:
+
+| Thematic Model Bundle | Variance Explained (`R²`) | Adjusted `R²` |
+| :--- | :--- | :--- |
+| **Bundle 1: Community Asset Ownership Alone** | **16.8%** (`0.168`) | 0.141 |
+| **Bundle 2: Neighbourhood Environment (Problems + Safety)** | **65.0%** (`0.650`) | 0.626 |
+| **Bundle 3: Civic & Social Capital (Mutual Aid + Civic Action + Welcoming Places)** | **52.0%** (`0.520`) | 0.468 |
+| **Bundle 4: Personal Connection (Never Lonely Share)** | **26.6%** (`0.266`) | 0.242 |
+| **Combined Social & Environmental Bundles (Without Ownership)** | **77.0%** (`0.770`) | 0.714 |
+| **Full Model (All Social/Environmental Bundles + Asset Ownership)** | **78.2%** (`0.782`) | 0.719 |
+
+### 6c. Composite Index & Moderation Regression (`R² = 0.820`, Adjusted `R² = 0.785`)
+Because individual civic and safety indicators move together (`multicollinearity`), combining *Mutual Aid + Civic Action + Welcoming Places + Safety* into a single **Composite Social Capital Index** and adding an **Asset Ownership × Neighbourhood Problems** moderation term isolates each pillar's independent weight (`z-scored β`):
+
+| Model Predictor | Standardized `β` | `t`-Statistic | `p`-Value | Statistical Interpretation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Neighbourhood Problems (Environmental Stressor)** | **-0.729** | -4.973 | **< 0.0001** | **Dominant independent negative driver** |
+| **Moderation Term (`Asset Ownership × Neighbourhood Problems`)** | **-0.497** | -2.663 | **0.0131** | **Significant negative interaction** |
+| **Composite Social Capital Index** | **+0.270** | +2.504 | **0.0189** | **Significant independent positive driver** |
+| **Social Isolation (`Never Lonely Share`)** | +0.148 | +1.505 | 0.1445 | Positive direction; attenuated in joint model |
+| **Community Ownership: Asset Count (Direct Main Effect)** | -0.320 | -1.627 | 0.1157 | Non-significant standalone main effect |
 
 ### Key Analytical Takeaways
-* **Everyday Neighbourhood Conditions Dominate:** The prevalence of local environmental stressors—noisy neighbours, vandalism, and anti-social behaviour (`ρ = -0.784`)—and everyday interpersonal trust (`ρ = +0.726`) explain vastly more variance in community belonging than council-level asset ownership (`ρ = +0.558` nationally; `ρ = +0.285` on the mainland).
-* **Conditional Role of Community Ownership:** Community asset ownership is best understood as a **secondary institutional enabler** rather than a standalone primary driver. Where community-owned halls, shops, or land parcels exist, they likely reinforce local mutual aid—but they cannot substitute for safe, disorder-free neighbourhoods or overcome urban isolation at scale.
+1. **Neighbourhood Disorder and Social Capital Drive Belonging (`77.0%` Variance Explained Without Ownership):** Environmental stressors (`β = -0.729, p < 0.0001`) and composite civic/social capital (`β = +0.270, p = 0.0189`) account for nearly all explainable variation across Scottish councils. Adding community asset count adds just **+1.2 percentage points** (`ΔR² = +0.012`) to the combined social/environmental model.
+2. **Community Assets Reinforce Civic Spaces—Not Personal Isolation:** Community ownership correlates positively with civic action (`ρ = +0.453`), welcoming spaces (`ρ = +0.374`), and mutual aid (`ρ = +0.487`), confirming its role in sustaining local civic infrastructure. However, it shows **zero correlation with personal loneliness (`ρ = -0.050, p = 0.7865`)**.
+3. **Conditional Moderation (`β = -0.497, p = 0.0131`):** The significant interaction between asset count and neighbourhood problems lifts model fit to **82.0% (`R² = 0.820`)** and reveals that community assets do not insulate councils against local disorder; rather, community ownership only coincides with high belonging where everyday neighbourhood problems are already low.
 
 ---
 
@@ -108,8 +136,12 @@ Cross-tabulating belonging by **Housing Tenure (`Sheet 25`)**, **SIMD Deprivatio
 | **Tenure: Private Rented vs. Owner-Occupied** | `[u]` Suppressed | `[u]` Suppressed | -10.8 pp | **`[u]` Suppressed** | **29 / 32 (8 of 8 in Q4)** |
 | **SIMD: Quintile 1 (Most Deprived) vs. Q5** | -14.3 pp | `[u]` Suppressed | -8.4 pp | **`[u]` Suppressed** | **27 / 32 (8 of 8 in Q4)** |
 | **Disability: Disabled vs. Non-Disabled** | +1.5 pp (`32.3%` vs `31.5%`) | -0.8 pp | -1.8 pp | +3.0 pp (`48.4%` vs `45.3%`) | 1 / 32 |
+| **Age Cohort: Young Adults (`25–34`) vs. Older Adults (`75+`)** | `[u]` Suppressed | **-31.2 pp** (`28.1%` vs `54.0%`) | **-24.6 pp** (`23.7%` vs `48.3%`) | **`[u]` Suppressed** | **27 / 32 (8 of 8 in Q1 & Q4)** |
+
 
 ### Key Analytical & Governance Takeaways
 1. **Homeowner Gains Outpace Social Renters in Q4 Councils:** In top-quartile ownership councils (`Q4`), "very strong" belonging among **owner-occupiers** surges to **50.1%** (up from `36.0%` in Q1), whereas **social renters** remain at **26.6%** (up only slightly from `23.3%` in Q1). Consequently, the belonging gap between social renters and homeowners **widens to -19.0 percentage points** in Q4—and reaches **-18.2 pp in Highland** (`24.8%` vs. `43.0%` council average) and **-15.5 pp in Dumfries and Galloway** (`23.1%` vs. `38.6%`). High aggregate asset ownership does not automatically bridge tenure-based social divides.
 2. **Subgroup Visibility Is Redacted Where Needed Most:** Because unweighted subgroup bases fall below reliability thresholds (`n < 50`), **SIMD Quintile 1 (20% most deprived)** is suppressed (`[u]`) in **27 of 32 councils** and **Private Rented** in **29 of 32 councils**—including **100% of Q4 high-ownership councils (`8/8`)**. Furthermore, cross-sectional public tables do not publish multi-variable intersections (e.g., *disabled women living in deprived areas within high-ownership councils*).
 3. **Localized Disability Divergence:** While aggregate disability belonging tracks closely to non-disabled averages across quartiles (`-1.8 pp` to `+3.0 pp`), council-level inspection exposes sharp local divergence—notably in **Highland** (`246` assets), where disabled residents trail the council average by **-8.6 percentage points** (`34.4%` vs. `43.0%`).
+4. **Underlying Sample Coverage Floor (`0.212%` of Scottish Adults) & Item Non-Response Anomaly:** Auditing the unweighted `Base` rows in `Sheet 21` confirms that the SHS 2025 module rests on **9,720 random adults** nationally (**0.2122%** of Scotland’s ~4.58M `16+` population), with **25 of 32 councils** clustered near a minimum sample floor of **220–250 respondents** (versus **820** in *Glasgow City* and **740** in *City of Edinburgh*). Slicing a 220–240 person sample into demographic subgroups immediately drops cell counts below the 50-respondent confidentiality floor, explaining the high `[u]` suppression rate. Additionally, while `"Don't know"` item non-response averages **1.3%** nationally, **Angus** exhibits an anomalous **11.8%** `"Don't know"` rate (`n = 230`), artificially depressing its combined belonging share (`68.0%`).
+
